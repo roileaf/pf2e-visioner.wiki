@@ -77,23 +77,34 @@ Discoverable loot tokens with DC left blank will use a default DC that may be ad
 ## Seeking for Hidden Walls and Secret Doors
 Visioner adds the ability to flag segments of hidden walls or doors with a DC for the seek template.
 
-Wall segments opened using Foundry Wall Controls are granted a new Visioner-specific menu allowing you to set flags, such as making the wall hidden (discoverable through the seek action) and setting a stealth DC:
-
-
-| Wall Settings | Description |
-| --- | --- |
-| ![Wall Settings](images/actions/seek_wall_settings.png) | **Hidden Wall:** Toggling the wall as hidden marks it to Visioner as discoverable by the Seek action. Successful Seek rolls including that wall segment will highlight it with a luminescent PIXI overlay to the seeker, alerting them to the fact they have discovered a hidden wall or door.<br> <br> **Wall Identifier:** Acts as a way for the GM to quickly identify and reference wall segments without needing to refer to their UUID. Wall identifiers can be used to chain discovery of one wall segment to another using connected walls (see below.) <br> <br> **Stealth DC:** Allows each wall segment customized to have its own custom DC value. If left blank, the default DC specified in settings is used. <br> <br> **Connected Walls:** Allows discovery of one wall segment to chain to other wall segments. Note that this relationship is one-way - to make the relationship two way you will need to also fill out the connected walls field on the other wall(s). |
-
-Visioner also adds a full Wall Settings window, accessible through Foundry Wall Controls in the sidebar:
-
-![Wall Control UI](images/actions/seek_wall_control_ui.png)
-
-The full menu allows for quickly adding Visioner flags from a filterable list of all wall segments on the map:
-
-![Full Wall Settings Menu](images/actions/seek_wall_settings_full.png)
-
-> [!NOTE]
-> Visioner allows further customization of walls in the form of fine tuning of cover granted by individual wall segments. To read about walls further check out [the related section](auto-cover.md#walls-and-cover) of the Auto-Cover page.
-
 # Sneak
 Sneak undoubtedly has the most complex workflow of the actions enhanced by Visioner. 
+
+When a sneak action is rolled, the chat card will be injected will a callout as follows:
+
+| Game Master View | Player View |
+| --- | --- |
+| ![Sneak GM Callout](images/actions/sneak_gm_chat.png) | ![Sneak Player Callout](images/actions/sneak_player_chat.png) |
+
+> [!NOTE]
+> Max sneak distance is not enforced - the distance is merely stated for both GM and player in the callout as a reminder. Max sneak distance is determined by using half the token's actor's speed rounded down by default. This number may be modified by feats and features as described in the [wiki entry](feats-features.md) on the subject.
+
+> [!IMPORTANT]
+> Once a player rolls sneak, their movement is locked in place by an effect until `Start Sneak` is clicked to begin movement. If the action needs to be cancelled (e.g. because of a mis-click) the effect may be removed manually by the GM or the player.
+
+Once the `Start Sneak` button is clicked, the player may move their token. While the sneak movement is in progress, an effect on the token informs the player and GM that the token is Foundry-Invisible to all other players. This applies both to allies and opposition. Once the sneak is completely resolved the token will reappear to players according to its Visioner visibility state.
+
+The Visioner callout disappears to the player, but changes for the GM as follows:
+
+![Modified Sneak GM Callout](images/actions/sneak_gm_chat_2.png)
+
+> [!NOTE]
+> Visioner determines that movement has ended when the GM uses `Open Sneak Results` or `Apply Changes` on the sneak chat card.
+
+![Sneak Results](images/actions/sneak_results.png)
+
+- Both start and end positions are tested for Sneak action requirements being met by AVS and auto-cover, if they are turned on. If either test fails, sneak cannot be performed against that token and the visibility state recommendation will be `observed`.
+- Cover bonus should be applied to the roll if a degree of cover is maintained over the course of the entire movement, by RAW. Due to technical limitations and the likelihood that player paths may confuse the automation, cover bonus is currently manually applied by the GM.
+
+> [!IMPORTANT]
+> 
