@@ -61,8 +61,6 @@ Visioner checks **three** lighting sources and uses the **darkest**:
 - Target's location
 - Ray between them
 
-**Important:** Standing in darkness looking at someone in bright light? You can see them!
-
 ### Vision Types
 
 **Normal Vision:** Works in bright (observed) and dim (concealed). Fails in darkness.
