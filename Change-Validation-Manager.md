@@ -69,8 +69,6 @@ Opened from the indicator. It splits invalid overrides into two logical tables w
 | Changes as Observer | Moved token acting as observer | The moved token's view of others         |
 | Changes as Target   | Moved token being observed     | Other observers' view of the moved token |
 
-If no specific mover can be resolved (edge recompute cases), all entries appear in whichever table context is available.
-
 Each Row Contains:
 
 - Token chip (observer or target) with portrait (actor image fallback to token texture or default svg).
@@ -78,7 +76,6 @@ Each Row Contains:
 - State delta visualization:
   - Visibility previous → current (only shown if different)
   - Cover previous → current (only shown if different)
-- Reason / contextual description (tooltip provides full text).
 - Action buttons: Accept (check icon) / Reject (times icon).
 
 Bulk Actions:
