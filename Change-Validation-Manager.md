@@ -36,6 +36,8 @@ If nothing actually changed (e.g. the override still matches recalculated state)
 
 ## Override Indicator (Floating Badge)
 
+![Override Indicator](images/avs/changes-validation-indicator.png)
+
 Behavior:
 
 - Pulses while there are pending invalid overrides.
@@ -57,6 +59,8 @@ Sneak Handling:
 ---
 
 ## Change Validation Dialog
+
+![Override Indicator](images/avs/changes-validation-dialog.png)
 
 Opened from the indicator or directly by code when a large batch occurs. It splits invalid overrides into two logical tables when a moved token is known:
 
@@ -82,10 +86,6 @@ Bulk Actions:
 - Accept (table header): Applies all changes in that table only.
 - Accept All (footer): Applies every change across both tables.
 - Reject All (footer): Keeps all overrides (no state change) and closes dialog.
-
-Keyboard & Accessibility:
-
-- Buttons have aria‑labels & tooltips; icons reflect state transitions with directional arrow.
 
 ---
 
