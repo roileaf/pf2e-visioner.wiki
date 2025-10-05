@@ -12,8 +12,8 @@ Lighting conditions, impairment to the sense used, or a region of concealment is
 
 Merisiel, on the other hand, is manually set to Observed. Manual "overrides" are important and common even when AVS is enabled both for enforcing GM discretion, or because an action has been taken which influences observation outside the scope of ambient conditions. In order to turn control of the token pair back over to AVS, the GM will often use the [Change Validation Manager](Change-Validation-Manager.md) which will prompt them to revert to AVS as tokens are moved or conditions change.
 
->> [!NOTE]
->> In addition to relying on the validation manager's prompts, the GM may return observation control to AVS at any time from the Vision Manager by selecting the lighting bolt and clicking apply.
+> > [!NOTE]
+> > In addition to relying on the validation manager's prompts, the GM may return observation control to AVS at any time from the Vision Manager by selecting the lighting bolt and clicking apply.
 
 ## AVS and the Senses
 
@@ -29,8 +29,8 @@ In many cases, where vision is an actor's main means of perception, lighting pla
 
 As tokens move between different levels of light, users with Visioner [tooltips](Home.md#tooltips) enabled will see state changes happen in real time, without the need to open the Visioner Manager or waiting to see the effect of an action taken.
 
->> [!NOTE]
->> oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection, adds flat checks for concealment and hidden, and provides a heat-map for lighting conditions that many GMs may find useful
+> > [!NOTE]
+> > oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection, adds flat checks for concealment and hidden, and provides a heat-map for lighting conditions that many GMs may find useful
 
 ## Darkness
 
@@ -40,7 +40,7 @@ Pathfinder 2e's rules pertaining to areas covered by a source of magical darknes
 
 ![Darkness Source Dialog](images/avs/darkness-dialog.png)
 
-Checking the `Treat as Heightened Darkness (rank 4+)` box will ensure that tokens with Dark Vision are treated as if blinded (per RAW) while inside or peering into the darkened area, whereas only tokens with Greater Dark Vision are granted immunity.
+Checking the `Treat as Heightened Darkness (rank 4+)` box will ensure that tokens with Dark Vision are seeing other tokens as concealed while inside or peering into or through the darkened area, whereas only tokens with Greater Dark Vision are granted immunity.
 
 ## AVS and Regions
 
@@ -63,9 +63,9 @@ Visioner Visibility regions confer hard-overridden observation states between to
 In the region configuration window the following options are available:
 
 - **Visibility State:** Select from one of the four major pf2e Observation States managed by Visioner (Observed, Concealed, Hidden, or Unobserved) to set a hard override the region should confer, or select AVS to automatically remove existing hard overrides.
-- **Apply to Inside Tokens:** If enabled, tokens inside the region will have the selected Visibility State applied vs other tokens *inside* the region.
+- **Apply to Inside Tokens:** If enabled, tokens inside the region will have the selected Visibility State applied vs other tokens _inside_ the region.
 - **Two-Way Region:** If enabled, tokens outside the region will also have the visibility state applied vs token inside the region.
 
-| Example Region Behavior | View from Inside Region | View from Outside Region |
-| --- | --- | --- |
+| Example Region Behavior                                                       | View from Inside Region                                                            | View from Outside Region                                                             |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | ![Visibility Region Config](images/avs/visioner-visibility-region-config.png) | ![Visibility Region Inside View](images/avs/visioner-visibility-region-inside.png) | ![Visibility Region Outside View](images/avs/visioner-visibility-region-outside.png) |
