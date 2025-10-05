@@ -44,7 +44,7 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 2. Tremorsense (if on ground)
 3. Lifesense (if living/undead)
 4. Echolocation (if not deafened)
-5. Hearing
+5. Hearing (if not deafened)
 6. Scent
 
 **Uses the first sense that works.**
