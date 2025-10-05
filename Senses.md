@@ -22,7 +22,7 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 | **Echolocation** | Precise\*         | ✅         | ✅             | Blocked by Deafened or Silence spell       |
 
 > [!IMPORTANT]
-Each special sense can be configured as **Precise** or **Imprecise** on individual actors in Foundry. Visioner uses your configured precision setting for all calculations.
+> Each special sense can be configured as **Precise** or **Imprecise** on individual actors in Foundry. Visioner uses your configured precision setting for all calculations.
 
 ### Conditions
 
@@ -106,43 +106,6 @@ Visioner checks **three** lighting sources and uses the **darkest**:
 
 - **If configured as Imprecise:** Hidden
 - **If configured as Precise:** Observed
-
----
-
-## Common Questions
-
-**Q: Does darkvision work in magical darkness?**  
-A: Yes for Rank 1-3. Concealed in Rank 4+. Greater darkvision works in all ranks.
-
-**Q: Difference between low-light and darkvision?**  
-A: Low-light treats dim as bright but fails in darkness. Darkvision works in darkness.
-
-**Q: Does Silence block tremorsense/lifesense?**  
-A: No! Only blocks echolocation and hearing. Vision, tremorsense, lifesense, and scent still work.
-
-**Q: Can tremorsense detect stationary creatures?**  
-A: Yes, as long as they're on the ground.
-
-**Q: Does lifesense detect vampires?**  
-A: Yes, they're undead.
-
-**Q: Does lifesense detect constructs?**  
-A: No, only living and undead creatures.
-
----
-
-## Configuring Special Senses in Foundry
-
-Special senses can be set as **Precise** or **Imprecise** on each actor:
-
-1. Open the actor's character sheet
-2. Go to the **Details** tab
-3. Find the **Senses** section
-4. Each special sense has a precision toggle
-
-**Example:** A creature with "Tremorsense (Precise) 60 feet" will provide Observed results through walls, while "Tremorsense (Imprecise) 60 feet" only provides Hidden results.
-
-**Visioner automatically uses your configured precision settings** for all visibility calculations.
 
 ---
 
