@@ -89,11 +89,9 @@ Conditions can dramatically change what creatures can perceive. Here's a compreh
 
 **How Visioner handles Silence:**
 
-- If either the observer OR target has the Silence effect, sound is blocked between them
+- If the target has the Silence effect, sound is blocked as if the observer is deafened
 - Treated the same as standing on opposite sides of a sound-blocking wall
 - Non-auditory senses work normally
-
-**Important:** Unlike being Deafened (which is a condition on the observer), Silence is an **area effect** that blocks sound for everyone within or passing through it.
 
 #### Understanding the Dazzled Condition
 
