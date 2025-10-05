@@ -121,28 +121,39 @@ Understanding **sense precision** is critical to knowing what your players can d
 - Vision (normal, low-light, darkvision, greater darkvision)
 - Echolocation
 - Light-perception (rare)
+- Any other precise sense
 
 **What this means:**
 
 - You know the target's **exact location**
 - You can make attacks without penalty (unless concealment/cover apply)
-- The target is not flat-footed against you
+- The target is not off-guard against you
 
 #### Imprecise Senses
 
-**Maximum result: Hidden**
+**Medium result: Hidden**
 
 - Tremorsense
 - Lifesense
 - Hearing
 - Scent
+- Any other imprecise sense
 
 **What this means:**
 
 - You know the target's **general area** but not exact location
-- Target is **hidden** from you (flat-footed against you)
+- Target is **hidden** from you (off-guard against you)
 - You must guess the target's square to attack
-- You have a 50% chance to miss due to hidden status (DC 11 flat check)
+- You must roll a DC 11 flat check, in order to hit
+
+**Maximum result: Undetected**
+
+- No way to detect the target
+
+**What this means:**
+
+- Target is **undetected** from you (off-guard against you)
+- You dont even know the target is there
 
 #### How Concealment Interacts with Senses
 
