@@ -12,7 +12,78 @@ While GMs are more than welcome to accept auto-cover and AVS data unconditionall
 
 ## Tooltips
 
-FILL IN A SECTION ON TOOLTIPS
+# Hover Tooltips
+
+Visual indicators that appear when hovering over tokens to show visibility and cover states between tokens.
+
+## Overview
+
+The hover tooltip system provides real-time visual feedback by displaying badges above tokens when you hover over them. These badges show visibility states (concealed, hidden, undetected) and cover levels (lesser, standard, greater) between tokens.
+
+## Modes
+
+### Target Mode (Default)
+
+Shows how **other tokens see** the hovered token.
+
+- Badges appear on observer tokens
+- Reveals what visibility/cover others have against your token
+
+### Observer Mode (O Key)
+
+Shows how the **hovered token sees** other tokens.
+
+- Badges appear on target tokens
+- Reveals what visibility/cover your token has against others
+- Only available for tokens you control (players) or all tokens (GM)
+
+## Badge Types
+
+### Visibility Badges
+
+- **Concealed** (yellow eye): Target has concealment
+- **Hidden** (red eye-slash): Target is hidden
+- **Undetected** (purple question): Target is undetected
+
+### Cover Badges
+
+- **Lesser** (green shield): +1 AC circumstance bonus
+- **Standard** (orange shield): +2 AC circumstance bonus
+- **Greater** (red shield): +4 AC circumstance bonus
+
+### Combined Display
+
+When both visibility and cover apply, two badges appear side-by-side above the token.
+
+## Keyboard Shortcuts
+
+| Key     | Action                                             |
+| ------- | -------------------------------------------------- |
+| **Alt** | Show target-mode overlay for all controlled tokens |
+| **O**   | Toggle observer mode while held                    |
+
+## Settings
+
+- **Enable Hover Tooltips**: Master toggle for the entire tooltip system (GM only)
+- **Allow Player Tooltips**: Whether players can see tooltips at all (GM only)
+- **Block Player Target Tooltips**: Prevents players from seeing target-mode tooltips (GM only)
+- **Tooltip Font Size**: Adjusts badge size and text (8px to 24px)
+- **Colorblind Mode**: Changes badge colors for accessibility
+
+## Permissions
+
+### GM Users
+
+- Can always see tooltips when **Enable Hover Tooltips** is on
+- Full access to both target and observer modes
+- Can see tooltips for all tokens regardless of ownership
+
+### Player Users
+
+- Require both **Enable Hover Tooltips** AND **Allow Player Tooltips** to be enabled by GM
+- **Observer Mode (O key)**: Always allowed when tooltips are enabled - shows how their tokens see others
+- **Target Mode (hover)**: Only works for tokens they own, unless **Block Player Target Tooltips** is disabled
+- **Alt Key**: Shows target-mode overlay for their controlled tokens only
 
 ## Glossary of Terms
 
@@ -22,7 +93,7 @@ The following internal terminology may prove useful to advanced users:
 
 - **AVS:** Automated Visibility System. AVS is the subsystem the module uses to automatically update the state of visibility between token-pairs. It considers conditions and effects on the actor, line of sight, and conditions on the scene, such as lighting - generally to toggle between `Observed` and `Concealed` where applicable.
 
-- **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does *not* refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
+- **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does _not_ refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
 
 - **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. Example: tokens are made Foundry-Invisible to all tokens for whom they are `Undetected`.
 
@@ -38,6 +109,6 @@ The following internal terminology may prove useful to advanced users:
 
 - **Token-Pair:** A single conditional relationship between two tokens with regard to visibility or cover.
 
-- **Visioner Manager:** Main UI Dialog that can be called up by GM-role users at any time. It shows and manages booth visibility and cover token-pair relationships.  
+- **Visioner Manager:** Main UI Dialog that can be called up by GM-role users at any time. It shows and manages booth visibility and cover token-pair relationships.
 
 - **Quick Edit:** Streamlined dialog used to quickly manage vision and cover for a single token pair between a selected token and a targeted token in Foundry.
