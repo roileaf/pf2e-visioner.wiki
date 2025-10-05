@@ -95,5 +95,5 @@ Requires/ improves [Very Sneaky](#very-sneaky)
 
 ## Sense the Unseen
 
-- When seeking for an Undetected target, and failing, the Seek dialog will show a special Reactions button that allows the GM to apply a reaction actions on the outcomes.
+- The Seek dialog will show a special Reactions button that allows the GM to apply a reaction actions on the outcomes, when conditions are met.
 - For Sense the Unseen, this button will apply the Hidden state to all failed outcomes that the current state is Undetected when clicked.
