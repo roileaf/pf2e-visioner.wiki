@@ -38,8 +38,8 @@ In Roll Dialog cover overrides, the cover level calculated by the system will be
 - For actions taken (such as attacks) where the cover of the target from the origin token impacts its AC, overriding to a greater level of cover will benefit the target.
 - For actions taken (such as Hide) where the cover of the origin token from its targets impacts a bonus to the action roll, overriding to a greater level of cover will benefit the origin token.
 
->> [!IMPORTANT]
->> When cover is overridden manually, the cover override buttons will be removed from roll dialogs.
+> [!IMPORTANT]
+> When cover is overridden manually, the cover override buttons will be removed from roll dialogs.
 
 ![Cover Override Removed](images/cover/cover-override-removed.png)
 

@@ -22,7 +22,7 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 | **Echolocation** | Precise\*         | ✅         | ✅             | Blocked by Deafened or Silence spell       |
 
 > [!IMPORTANT]
-> Each special sense can be configured as **Precise** or **Imprecise** on individual actors in Foundry. Visioner uses your configured precision setting for all calculations.
+Each special sense can be configured as **Precise** or **Imprecise** on individual actors in Foundry. Visioner uses your configured precision setting for all calculations.
 
 ### Conditions
 

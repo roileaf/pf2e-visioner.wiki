@@ -7,9 +7,9 @@ PF2e Visioner hardcodes accommodations for Pathfinder 2e feats and features that
 Homebrew feats may eventually receive support for similar functionality through the use of custom Rule Elements at later stages of development.
 
 > [!IMPORTANT]
-> Feats that require or upgrade other feats as prerequisites are marked as such to make them easier to follow; however, the module does not enforce these prerequisites.
+Feats that require or upgrade other feats as prerequisites are marked as such to make them easier to follow; however, the module does not enforce these prerequisites.
 >
-> PF2e Visioner does not attempt to enforce movement limits, but does add a reminder of max movement when taking the Sneak action.
+>PF2e Visioner does not attempt to enforce movement limits, but does add a reminder of max movement when taking the Sneak action.
 
 ## Camouflage
 
