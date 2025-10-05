@@ -74,8 +74,6 @@ Conditions can dramatically change what creatures can perceive. Here's a compreh
 
 #### Understanding the Silence Spell
 
-The **Silence** spell creates a 10-foot emanation where sound cannot exist:
-
 **What Silence blocks:**
 
 - **Hearing** – Cannot detect creatures by sound
