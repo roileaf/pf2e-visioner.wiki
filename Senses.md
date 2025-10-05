@@ -8,8 +8,8 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 
 | Vision Type            | Bright Light | Dim Light  | Darkness   | Magical Darkness (Rank 4+) |
 | ---------------------- | ------------ | ---------- | ---------- | -------------------------- |
-| **Normal Vision**      | ✅ Observed  | ⚠️ Concealed | ❌ Blind   | ❌ Blind                   |
-| **Low-Light Vision**   | ✅ Observed  | ✅ Observed | ❌ Blind   | ❌ Blind                   |
+| **Normal Vision**      | ✅ Observed  | ⚠️ Concealed | ❌ Hidden   | ❌ Hidden                   |
+| **Low-Light Vision**   | ✅ Observed  | ✅ Observed | ❌ Hidden   | ❌ Hidden                   |
 | **Darkvision**         | ✅ Observed  | ✅ Observed | ✅ Observed | ⚠️ Concealed               |
 | **Greater Darkvision** | ✅ Observed  | ✅ Observed | ✅ Observed | ✅ Observed                |
 
