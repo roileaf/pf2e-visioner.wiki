@@ -92,3 +92,8 @@ Requires/ improves [Very Sneaky](#very-sneaky)
 
 - Maximum movement in the Start Sneak callout and Sneak Results chip are adjusted up to the token's actor's full speed
 - Within the Sneak Results dialog, Start Position prerequisites are ignored for the purpose of validating the roll result.
+
+## Sense the Unseen
+
+- The Seek dialog will show a special Reactions button that allows the GM to apply a reaction actions on the outcomes, when conditions are met.
+- For Sense the Unseen, this button will apply the Hidden state to all failed outcomes that the current state is Undetected when clicked.
