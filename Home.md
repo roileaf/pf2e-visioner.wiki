@@ -10,13 +10,7 @@ These systems are easily toggled off and are designed to be as easy to override 
 
 While GMs are more than welcome to accept auto-cover and AVS data unconditionally at times to expedite and streamline gameplay, please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask you to consider this both as you play and in bug-reporting and feature requests.
 
-## Tooltips
-
-# Hover Tooltips
-
-Visual indicators that appear when hovering over tokens to show visibility and cover states between tokens.
-
-## Overview
+## Hover Tooltips
 
 The hover tooltip system provides real-time visual feedback by displaying badges above tokens when you hover over them. These badges show visibility states (concealed, hidden, undetected) and cover levels (lesser, standard, greater) between tokens.
 
