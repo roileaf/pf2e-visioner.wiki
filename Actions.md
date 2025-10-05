@@ -6,7 +6,7 @@ PF2e Visioner adds functionality to the chat cards of several roll types and act
 
 Actions that produce a Results Dialog, (which allows the GM to exert discretion over recommended vision state changes) also generate an `Apply Changes` button (which accepts all auto-generated recommendations, sight-unseen.)
 
-A description of the *standard* flow for each of these actions follows below. Visioner may make some modifications to some of the workflows described when the actor taking the action has a [feat or class feature](Feats-and-Features.md) that affects the way the action works for them.
+A description of the _standard_ flow for each of these actions follows below. Visioner may make some modifications to some of the workflows described when the actor taking the action has a [feat or class feature](Feats-and-Features.md) that affects the way the action works for them.
 
 ## Results Dialogs
 
@@ -17,18 +17,18 @@ Visioner adds a results dialog to actions allowing GMs to easily alter the visib
 
 ### Filters
 
-Each action dialog is able to filter results based on a number of criteria represented by checkboxes in the header of the window. Token pairs that are filtered out from view are ***not*** acted upon when changes are applied.
+Each action dialog is able to filter results based on a number of criteria represented by checkboxes in the header of the window. Token pairs that are filtered out from view are **_not_** acted upon when changes are applied.
 
 **Filters include:**
 
-| Filter | Description |
-| --- | --- |
-|**Filter by Viewport** | Only tokens that are within the visible range of the GM's screen will be shown in the dialog and acted upon. This prevents tokens that are not Foundry-hidden but well outside of the immediate "action" from impacting workflow and performance. |
-|**Hide Foundry-Hidden Tokens** | Tokens that have their visibility state toggled off by Foundry core are generally precluded from Visioner consideration in auto-cover and AVS, and may also be filtered from dialog boxes. This is particularly helpful on large maps with many tokens placed as Foundry-Hidden for setup.|
-| **Ignore Allies** | Do not view or manipulate visibility states between allies (e.g. sneaking and becoming undetected by fellow party members.) |
-| **Show Only Changes** | Filter out token-pair rows in the table in which the visibility state does not change. |
-| **Show Only Encounter Tokens** | Filter out all tokens not in the current combat. |
-| **Ignore Walls** ***(seek only)*** | Filter hidden walls and doors from seek results, and prevent the action from causing them to be discovered by the seeker. |
+| Filter                             | Description                                                                                                                                                                                                                                                                                |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Filter by Viewport**             | Only tokens that are within the visible range of the GM's screen will be shown in the dialog and acted upon. This prevents tokens that are not Foundry-hidden but well outside of the immediate "action" from impacting workflow and performance.                                          |
+| **Hide Foundry-Hidden Tokens**     | Tokens that have their visibility state toggled off by Foundry core are generally precluded from Visioner consideration in auto-cover and AVS, and may also be filtered from dialog boxes. This is particularly helpful on large maps with many tokens placed as Foundry-Hidden for setup. |
+| **Ignore Allies**                  | Do not view or manipulate visibility states between allies (e.g. sneaking and becoming undetected by fellow party members.)                                                                                                                                                                |
+| **Show Only Changes**              | Filter out token-pair rows in the table in which the visibility state does not change.                                                                                                                                                                                                     |
+| **Show Only Encounter Tokens**     | Filter out all tokens not in the current combat.                                                                                                                                                                                                                                           |
+| **Ignore Walls** **_(seek only)_** | Filter hidden walls and doors from seek results, and prevent the action from causing them to be discovered by the seeker.                                                                                                                                                                  |
 
 ## Attack Consequences
 
@@ -72,19 +72,19 @@ The Seek action will function slightly differently depending on the state of rel
 
 - If a template is being used, the roll chat will be injected with a user-interactable callout and button. This is visible to both the GM and the player, allowing them to place a template with a 15' radius with which to perform Seek:
 
-    ![Seek Template Button](images/actions/seek_template_chat.png)
+  ![Seek Template Button](images/actions/seek_template_chat.png)
 
-     Once the template is set, the `Open Results` and `Apply Changes` buttons will become visible to the GM, as below.
+  Once the template is set, the `Open Results` and `Apply Changes` buttons will become visible to the GM, as below.
 
 - If, instead, a default distance is set in settings, results will automatically be bounded by that range from the token of origin and results will be available to the GM immediately:
 
-    ![Seek Results Buttons](images/actions/seek_range_chat.png)
+  ![Seek Results Buttons](images/actions/seek_range_chat.png)
 
 **Opening the dialog yields a results window similar to those of other actions:**
 
 ![Seek Results](images/actions/seek_results_dialog.png)
 
-The Seek results dialog differs in that the visibility states column changes how the acting token *perceives* the tokens listed, instead of affecting how they are perceived by them.
+The Seek results dialog differs in that the visibility states column changes how the acting token _perceives_ the tokens listed, instead of affecting how they are perceived by them.
 
 In addition, Seek is particularly interesting because in addition to seeking to improve visibility on character tokens, Visioner provides using Seek on Loot Tokens and Hazards with a stealth DC, and even adds properties to hidden walls and doors to allow players to discover them with the Seek action.
 
@@ -122,12 +122,12 @@ Sneak undoubtedly has the most complex workflow of the actions enhanced by Visio
 
 When a Sneak action is rolled, the chat card will be injected with a callout. This callout is visible to both the GM and the player, and includes a button for the player to click to begin their sneak movement, as well as a reminder of the maximum distance they may move while sneaking:
 
-| Game Master View | Player View |
-| --- | --- |
+| Game Master View                                      | Player View                                                   |
+| ----------------------------------------------------- | ------------------------------------------------------------- |
 | ![Sneak GM Callout](images/actions/sneak_gm_chat.png) | ![Sneak Player Callout](images/actions/sneak_player_chat.png) |
 
 > [!IMPORTANT]
-Once a player rolls sneak, their movement is locked in place by an effect until `Start Sneak` is clicked to begin movement. If the action needs to be cancelled (e.g. because of a mis-click) the effect may be removed manually by the GM or the player.
+> Once a player rolls sneak, their movement is locked in place by an effect until `Start Sneak` is clicked to begin movement. If the action needs to be cancelled (e.g. because of a mis-click) the effect may be removed manually by the GM or the player.
 
 Once the `Start Sneak` button is clicked, the player may move their token. While the sneak movement is in progress, an effect on the token informs the player and GM that the token is Foundry-Invisible to all other players. This applies both to allies and opposition. Once the sneak is completely resolved the token will reappear to players according to its Visioner visibility state.
 
@@ -146,7 +146,7 @@ Visioner determines that movement has ended when the GM uses `Open Sneak Results
 - Cover bonus should be applied to the roll if a degree of cover is maintained over the course of the entire movement, by RAW. Due to technical limitations and the likelihood that player paths may confuse the automation, cover bonuses for Sneak must currently be manually applied by the GM.
 
 > [!IMPORTANT]
-For AVS users: While a token is moving under Sneak, [Change Validation Manager](Change-Validation-Manager.md) treats that token as unobservable and will not prompt to remove overrides affecting it. Other tokens remain subject to AVS prompts as normal. If the sneaking token gains full line of sight to a hidden or unobserved token while moving, Change Validation Manager will still prompt the GM to decide whether the token should be revealed.
+> For AVS users: While a token is moving under Sneak, [Change Validation Manager](Change-Validation-Manager.md) treats that token as unobservable and will not prompt to remove overrides affecting it. Other tokens remain subject to AVS prompts as normal. If the sneaking token gains full line of sight to a hidden or unobserved token while moving, Change Validation Manager will still prompt the GM to decide whether the token should be revealed.
 
 ## Take Cover
 

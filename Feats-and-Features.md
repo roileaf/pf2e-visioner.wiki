@@ -7,9 +7,9 @@ PF2e Visioner hardcodes accommodations for Pathfinder 2e feats and features that
 Homebrew feats may eventually receive support for similar functionality through the use of custom Rule Elements at later stages of development.
 
 > [!IMPORTANT]
-Feats that require or upgrade other feats as prerequisites are marked as such to make them easier to follow; however, the module does not enforce these prerequisites.
+> Feats that require or upgrade other feats as prerequisites are marked as such to make them easier to follow; however, the module does not enforce these prerequisites.
 >
->PF2e Visioner does not attempt to enforce movement limits, but does add a reminder of max movement when taking the Sneak action.
+> PF2e Visioner does not attempt to enforce movement limits, but does add a reminder of max movement when taking the Sneak action.
 
 ## Camouflage
 
@@ -56,11 +56,11 @@ Requires [Swift Sneak](#swift-sneak)
 
 Trigger: Token begins a Sneak within difficult terrain matching their chosen type according to the following chart:
 
-| Scene or Region Environment    | Difficult Terrain Type|
-| ------------------------------ | --------------------- |
-| Mountain / Underground / Urban | Rubble                |
-| Arctic                         | Snow                  |
-| Forrest                        | Underbrush            |
+| Scene or Region Environment    | Difficult Terrain Type |
+| ------------------------------ | ---------------------- |
+| Mountain / Underground / Urban | Rubble                 |
+| Arctic                         | Snow                   |
+| Forrest                        | Underbrush             |
 
 - Callout for Start Sneak adjusted to remind player that they will automatically succeed their Sneak so long as they follow the feat prerequisites.
 - If feat prerequisites are met, a chip is added to the Sneak Results dialog reminding the GM the recommendations may have changed due to the feat.
@@ -68,8 +68,8 @@ Trigger: Token begins a Sneak within difficult terrain matching their chosen typ
 
 ## That's Odd
 
->> [NOTE!]
->> We may be revising or removing the way this feat functions if we determine it doesn't quite fit the spirit of the Paizo description as written
+> [!NOTE]
+> We may be revising or removing the way this feat functions if we determine it doesn't quite fit the spirit of the Paizo description as written
 
 - All Seek Actions performed within range of an anomaly (Loot Token, Trap Token, or Visioner Hidden Wall) are treated as success
 

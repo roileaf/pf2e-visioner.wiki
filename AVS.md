@@ -12,8 +12,8 @@ Lighting conditions, impairment to the sense used, or a region of concealment is
 
 Merisiel, on the other hand, is manually set to Observed. Manual "overrides" are important and common even when AVS is enabled both for enforcing GM discretion, or because an action has been taken which influences observation outside the scope of ambient conditions. In order to turn control of the token pair back over to AVS, the GM will often use the [Change Validation Manager](Change-Validation-Manager.md) which will prompt them to revert to AVS as tokens are moved or conditions change.
 
-> > [!NOTE]
-> > In addition to relying on the validation manager's prompts, the GM may return observation control to AVS at any time from the Vision Manager by selecting the lighting bolt and clicking apply.
+> [!NOTE]
+> In addition to relying on the validation manager's prompts, the GM may return observation control to AVS at any time from the Vision Manager by selecting the lighting bolt and clicking apply.
 
 ## AVS and the Senses
 
@@ -29,8 +29,8 @@ In many cases, where vision is an actor's main means of perception, lighting pla
 
 As tokens move between different levels of light, users with Visioner [tooltips](Home.md#tooltips) enabled will see state changes happen in real time, without the need to open the Visioner Manager or waiting to see the effect of an action taken.
 
-> > [!NOTE]
-> > oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection, adds flat checks for concealment and hidden, and provides a heat-map for lighting conditions that many GMs may find useful
+> [!NOTE]
+> oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection, adds flat checks for concealment and hidden, and provides a heat-map for lighting conditions that many GMs may find useful
 
 ## Darkness
 
