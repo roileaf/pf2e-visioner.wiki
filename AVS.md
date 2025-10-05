@@ -40,7 +40,7 @@ Pathfinder 2e's rules pertaining to areas covered by a source of magical darknes
 
 ![Darkness Source Dialog](images/avs/darkness-dialog.png)
 
-Checking the `Treat as Heightened Darkness (rank 4+)` box will ensure that tokens with Dark Vision are seeing other tokens as concealed while inside or peering into the darkened area, whereas only tokens with Greater Dark Vision are granted immunity.
+Checking the `Treat as Heightened Darkness (rank 4+)` box will ensure that tokens with Dark Vision are seeing other tokens as concealed while inside or peering into or through the darkened area, whereas only tokens with Greater Dark Vision are granted immunity.
 
 ## AVS and Regions
 
