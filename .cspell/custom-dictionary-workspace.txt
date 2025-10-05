@@ -1,0 +1,7 @@
+# Custom Dictionary Words
+darkvision
+Erzen
+lifesense
+Merisiel
+tremorsense
+Visioner

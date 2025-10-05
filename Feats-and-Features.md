@@ -1,4 +1,6 @@
-# Currently Supported Feats & Features
+# Feats and Features
+
+## Currently Supported Feats & Features
 
 PF2e Visioner hardcodes accommodations for Pathfinder 2e feats and features that modify the way certain stealth actions work. Below is a running list of those which are currently supported, along with a brief description of how module behavior is adjusted. For a full description of how a given feat works within the context of Pathfinder 2e RAW, please refer to the official books or to [AoN Pathfinder 2e SRD](https://2e.aonprd.com/Feats.aspx).
 
