@@ -62,7 +62,7 @@ Sneak Handling:
 
 ![Override Indicator](images/avs/changes-validation-dialog.png)
 
-Opened from the indicator or directly by code when a large batch occurs. It splits invalid overrides into two logical tables when a moved token is known:
+Opened from the indicator. It splits invalid overrides into two logical tables when a moved token is known:
 
 | Table               | Perspective                    | Rows Represent                           |
 | ------------------- | ------------------------------ | ---------------------------------------- |
