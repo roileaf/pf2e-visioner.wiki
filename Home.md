@@ -53,7 +53,7 @@ The following internal terminology may prove useful to advanced users:
 
 - **AVS:** Automated Visibility System. AVS is the subsystem the module uses to automatically update the state of observation between token-pairs. It considers senses other than vision, conditions and effects on the actor, line of sight, and conditions on the scene (such as lighting.)
 
-- **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does _not_ refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
+- **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does *not* refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
 
 - **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. Example: tokens are made Foundry-Invisible to all tokens for whom they are `Undetected`.
 

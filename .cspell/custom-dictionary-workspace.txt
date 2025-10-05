@@ -6,5 +6,6 @@ interactable
 keybind
 lifesense
 Merisiel
+Paizo
 tremorsense
 Visioner
