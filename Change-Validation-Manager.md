@@ -86,39 +86,20 @@ Bulk Actions:
 
 ---
 
-## What “Accept” vs “Reject” Does Internally
-
-| Action | Effect                                                                                              | Persistence                                                                  |
-| ------ | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| Accept | Removes the specific manual override entry for that pair dimension(s); AVS result becomes canonical | Token flags updated; subsequent recomputes treat it as baseline              |
-| Reject | Keeps existing manual override entry as‑is (re‑affirms it)                                          | Override remains stored; next drift may re‑prompt if AVS result shifts again |
-
-Accept All / group operations iterate the same logic in batch (efficient: no per‑row UI reflow until after loop completes).
-
----
-
-## Grouping Logic & IDs
-
-Override IDs are synthesized as `${observerId}-${targetId}` for deterministic lookup. Group operations filter by whether the moved token is the observer or target. If the moved token cannot be reliably resolved (rare), entries are not split and only global bulk actions are shown.
-
----
-
 ## Source Badges
 
-| Badge                                            | Meaning (Examples)                                            |
-| ------------------------------------------------ | ------------------------------------------------------------- |
-| Manual Override                                  | User manually set visibility/cover pair                       |
-| Sneak                                            | State change caused by Sneak logic altering expectation       |
-| Action (Point Out, Seek, Hide, Create Diversion) | Temporary or rule‑driven effect adjusted visibility           |
-| System                                           | Internal AVS structural adjustment (lighting / region change) |
+| Badge                                                   | Meaning (Examples)                                  |
+| ------------------------------------------------------- | --------------------------------------------------- |
+| Manual Override                                         | User manually set visibility/cover pair             |
+| Action (Point Out, Seek, Hide, Create Diversion, Sneak) | Temporary or rule‑driven effect adjusted visibility |
 
-Badges let you quickly triage which overrides are likely safe to accept (e.g. geometry shift) vs ones you may want to keep (intentional manual concealment).
+Badges let you quickly triage which overrides are likely safe to accept vs ones you may want to keep (intentional override).
 
 ---
 
 ## Sneak & Filtering Details
 
-While sneaking, Visioner prioritizes the sneaker’s perspective. Target‑side deltas (others better or worse at seeing the sneaker) are hidden in the indicator to reduce noise mid‑stealth. They still appear in the dialog unless explicitly filtered by session design. This keeps focus on decisions the controlling player is most likely to make quickly.
+While sneaking, Visioner prioritizes the sneaker’s perspective. Target‑side deltas (others better or worse at seeing the sneaker) are hidden in the indicator to reduce noise mid‑stealth.
 
 ---
 
@@ -127,11 +108,17 @@ While sneaking, Visioner prioritizes the sneaker’s perspective. Target‑side 
 1. Move a token that has an existing manual override (e.g. forced Hidden to a foe).
 2. Indicator pulses: count 1.
 3. Hover: confirm which pair changed.
-4. Click: Dialog opens; visibility shows Hidden → Observed.
-5. Decide:
 
 - Accept: Let AVS update (override removed).
-- Reject: Keep override (stays Hidden even if geometry says otherwise).
+- Reject: Keep override (stays Hidden even if AVS says otherwise).
+
+OR:
+
+1. Click: Dialog opens; visibility shows Hidden → Observed.
+2. Decide:
+
+- Accept: Let AVS update (override removed).
+- Reject: Keep override (stays Hidden even if AVS says otherwise).
 
 6. Close dialog or use Accept All for multiple simultaneous shifts.
 
