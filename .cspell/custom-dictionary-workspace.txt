@@ -1,6 +1,9 @@
 # Custom Dictionary Words
 darkvision
 Erzen
+Gamemaster
+interactable
+keybind
 lifesense
 Merisiel
 tremorsense
