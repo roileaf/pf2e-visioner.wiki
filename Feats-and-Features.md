@@ -42,6 +42,11 @@ Requires [Swift Sneak](#swift-sneak)
 - Chip added to Hide and Sneak Results dialog informing GM that recommendations may be modified by feat
 - Within results dialogs: prerequisites for Hide, and End Position prerequisites for sneak, are ignored for the purpose of validating the roll result.
 
+## Sense the Unseen
+
+- The Seek dialog will show a special Reactions button that allows the GM to apply a reaction actions on the outcomes, when conditions are met.
+- Sense the Unseen specifically adds a button which will apply the Hidden state to all failed outcomes instead of Undetected.
+
 ## Sneaky
 
 - Maximum movement in the Start Sneak callout and Sneak Results chip are adjusted up by 5 ft.
@@ -92,8 +97,3 @@ Requires/ improves [Very Sneaky](#very-sneaky)
 
 - Maximum movement in the Start Sneak callout and Sneak Results chip are adjusted up to the token's actor's full speed
 - Within the Sneak Results dialog, Start Position prerequisites are ignored for the purpose of validating the roll result.
-
-## Sense the Unseen
-
-- The Seek dialog will show a special Reactions button that allows the GM to apply a reaction actions on the outcomes, when conditions are met.
-- For Sense the Unseen, this button will apply the Hidden state to all failed outcomes that the current state is Undetected when clicked.
