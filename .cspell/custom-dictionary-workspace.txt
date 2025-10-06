@@ -8,4 +8,5 @@ lifesense
 Merisiel
 Paizo
 tremorsense
+Valeros
 Visioner
