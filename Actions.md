@@ -98,7 +98,7 @@ Any token with a Stealth DC is potentially interactable with the Visioner Seek i
 
 1. Foundry visibility needs to be toggled on:
 
-![Loot States](images/actions/seek-loot-states.png)
+    ![Loot States](images/actions/seek-loot-states.png)
 
 2. In order to make the tokens not visible to players, Visioner visibility will need to be set to `hidden` for all player owned tokens
 
