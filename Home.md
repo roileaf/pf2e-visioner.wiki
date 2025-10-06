@@ -99,7 +99,7 @@ The following internal terminology may prove useful to advanced users:
 
 - **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. Example: tokens are made Foundry-Invisible to all clients for whom they are `Undetected`.
 
-- **Imprecise Sense:** (PF2e definition) An imprecise sense lets you know that a creature is present in the general area but doesn’t reveal its exact square or precise location. In Visioner this typically means the actor can at best achieve a `Concealed` or `Hidden` observation state unless another precise sense is available. 
+- **Imprecise Sense:** (PF2e definition) An imprecise sense lets you know that a creature is present in the general area but doesn’t reveal its exact square or precise location. In Visioner this typically means the actor can at best achieve a `Concealed` or `Hidden` observation state unless another precise sense is available.
 
 - **Manual Override:** A visibility or cover state explicitly set by a user or as the result of an action that supersedes AVS-computed results for that token-pair. Manual overrides are stored in token flags and are tracked by the Change Validation Manager so the GM may later accept AVS recomputation or retain the override.
 
