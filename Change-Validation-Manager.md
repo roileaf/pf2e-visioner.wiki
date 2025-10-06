@@ -1,4 +1,4 @@
-# Change Validation Manager (Override Indicator & Dialog)
+<!-- markdownlint-disable MD041 -->
 
 The Change Validation Manager allows GMs to manage manually overridden visibility states that AVS suspects should return to being automated.
 

@@ -1,4 +1,4 @@
-# Feats and Features
+<!-- markdownlint-disable MD041 -->
 
 ## Currently Supported Feats & Features
 

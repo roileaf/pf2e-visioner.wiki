@@ -1,4 +1,4 @@
-# Visioner Manager
+<!-- markdownlint-disable MD041 -->
 
 The Visioner Manager provides a centralized location for GMs to manage token visibility and cover. Bring up the token manager by selecting any token and using the assigned hotkey (CTL+SHIFT+V by default).
 

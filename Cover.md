@@ -1,4 +1,4 @@
-# Cover
+<!-- markdownlint-disable MD041 -->
 
 ## Auto-Cover
 

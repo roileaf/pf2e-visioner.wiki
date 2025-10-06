@@ -1,4 +1,4 @@
-# PF2E Visioner — Public API
+<!-- markdownlint-disable MD041 -->
 
 This document describes the public API exported by the PF2E Visioner module. It is intended for other module authors and for GMs scripting against the module.
 

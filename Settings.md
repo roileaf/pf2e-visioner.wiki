@@ -1,4 +1,4 @@
-# Settings
+<!-- markdownlint-disable MD041 -->
 
 ## Client and User Settings
 

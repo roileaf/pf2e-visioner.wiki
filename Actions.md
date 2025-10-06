@@ -1,5 +1,4 @@
-# Actions
-
+<!-- markdownlint-disable MD041 -->
 ## Overview
 
 PF2e Visioner adds functionality to the chat cards of several roll types and actions, tying vision state management in with the system. With the exception of Sneak and Seek, chat card callouts are exclusively visible to GM and Assistant GM user types.
