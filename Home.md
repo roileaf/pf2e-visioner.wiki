@@ -14,11 +14,17 @@ While GMs are more than welcome to accept auto-cover and visibility calculations
 
 The scope of pf2e Visioner is fairly comprehensive, but the core features are few and straightforward. Many users will be able to leverage most functionality they need by familiarizing themselves with the [Visioner Manager](Visioner-Manager.md) - the core menu for manually adjusting observation and cover pair relationships between tokens, and understanding the additions the module makes to various stealth and cover related system [actions.](Actions.md)
 
-## Tooltips
+## Hover Tooltips
 
 ### Observation and Vision Tooltips
 
-Visioner implements tooltips to show observation states at a glance. By default, the GM sees tooltips but other users may have them enabled in the [settings.](Settings.md) Visibility/ Observation Tooltips act on mouse hover. **By default tooltips are turned off for players.** You may have one token selected but quickly hover over another token to better understand its observation relationships. Tooltips do not override visibility shapes in Foundry, so regular players will not see tokens or tooltips that they are unable to see through their token vision. Even with tooltips enabled, players will not see indicators for undetected tokens.
+Visioner implements tooltips to show observation states at a glance. These tooltips show badges above other tokens when you hover over one.
+
+![Hover Tooltips](images/home/hover-tooltips.png)
+
+By default, the GM sees tooltips but other users may have them enabled in the [settings.](Settings.md) Visibility/ Observation Tooltips act on mouse hover. **By default tooltips are turned off for players.** You may have one token selected but quickly hover over another token to better understand its observation relationships. Tooltips do not override visibility shapes in Foundry, so regular players will not see tokens or tooltips that they are unable to see through their token vision. Even with tooltips enabled, players will not see indicators for undetected tokens.
+
+#### Target Mode
 
 **By default, tooltips quickly show how target tokens appear to an observer being hovered over:**
 
@@ -29,7 +35,9 @@ Visioner implements tooltips to show observation states at a glance. By default,
 | --- | --- |
 |![Tooltip Target GM](images/home/tooltip-target-gm.png) | ![Tooltip Target Token-Vision](images/home/tooltip-target-token-vision.png) |
 
-For GMs, and players with the feature enabled, you may also hold a keybind (default O) to show the opposite perspective.
+#### Observer Mode
+
+GMs may also hold a keybind (default `O`) to show the opposite perspective.
 
 **In the following figure, holding the keybind while hovering over Erzen illustrates how the tokens in low-light appear to him:**
 
@@ -39,36 +47,78 @@ In the above case the [Automatic Vision System](AVS.md) is enabled, so the dimly
 
 ### Cover Tooltip
 
-Visioner provides another keybind (default G) to quickly show cover relationships between tokens.
+Visioner provides another keybind (default `G`) to quickly show cover relationships between tokens.
 
 **The following figure shows (GM vision turned on) the cover of other tokens from the perspective of the hovered token on the top left:**
 
 ![Tooltip Cover](images/home/tooltip-cover.png)
 
+### Permissions
+
+#### GM Users
+
+- Can always see tooltips when **Enable Hover Tooltips** is on
+- Full access to both target and observer modes
+- Can see tooltips for all tokens regardless of ownership
+
+#### Player Users
+
+- Require both **Enable Hover Tooltips** AND **Allow Player Tooltips** to be enabled by GM
+- **Observer Mode (O key)**: Always allowed when tooltips are enabled - shows how their tokens see others
+- **Target Mode (hover)**: Only works for tokens they own, unless **Block Player Target Tooltips** is disabled
+- **Alt Key**: Shows target-mode overlay for their controlled tokens only
+
+### Table of Default Tooltip and Visualization Shortcuts
+
+| Key     | Action                                             |
+| ------- | -------------------------------------------------- |
+| **Alt** | Show target-mode overlay for all controlled tokens |
+| **O**   | Toggle observer mode while held                    |
+| **G**   | Show Auto-Cover Overlay                            |
+| **Y**   | Cover Visualization                                |
+
 ## Glossary of Terms
 
 The following internal terminology may prove useful to advanced users:
 
+- **Action Results Dialog:** (often shortened to Results Dialog) The Visioner-provided dialog attached to several actions (for example: Seek, Sneak, Hide, Take Cover). It lists token-pairs, the current state and Visioner recommendations, and provides controls to accept or reject changes either per-row or in bulk.
+
 - **Auto-Cover:** The subsystem of Visioner which uses tokens and walls to apply conditional cover relationships between tokens without manual intervention. When enabled, tokens' relative degree of cover from one another is determined and updated by the module as they move through the scene. There are several ways to manually adjust relative cover states granted by the system, as needed.
 
-- **AVS:** Automated Visibility System. AVS is the subsystem the module uses to automatically update the state of observation between token-pairs. It considers senses other than vision, conditions and effects on the actor, line of sight, and conditions on the scene (such as lighting.)
+- **AVS:** Automated Visibility System. AVS is the subsystem the module uses to automatically update the state of observation between token-pairs. It considers senses other than vision, conditions and effects on the actor, line of sight, and conditions on the scene (such as lighting).
 
-- **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does *not* refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
+- **AVS Concealment:** A type of scene region Visioner treats as an area of concealment (for example smoke or mist). AVS ray-tests these regions between an observer and target and applies concealment if appropriate; unlike event-triggered regions, these do not require a token to enter the region to affect observation.
 
-- **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. Example: tokens are made Foundry-Invisible to all tokens for whom they are `Undetected`.
-
-- **Observer:** Within a token-pair, the observer is the token observing a target.
-
-- **Override (AVS):** AVS is capable of determining fully observed or concealed statuses based on ambient conditions, actor senses, and pf2e conditions; however, it is frequently necessary to explicitly upgrade or downgrade degrees of observation due to actions taken or for GM-determined reasons. These state changes, whether set manually by the GM in the Token Manager, or from accepting Visioner recommendations from an action, are stored in flags on the target token as an override value which supersedes AVS. AVS uses the Change Validation Manager to remind GMs of overrides that may no longer be pertinent due to token movement or other triggers.
+- **Bright Light:** A lighting level in Visioner/Foundry in which normal vision treats tokens as fully observed. Bright light is the baseline for clear visibility in the lighting rules.
 
 - **Change Validation Manager:** GUI dialog comprised of a floating indicator button and a corresponding dialog. When token movement or line of sight changes in a way which may warrant removing an AVS override, this system allows visibility states to be quickly turned back over to AVS. Visioner won't ever perform this automatically, because removing more restrictive degrees of cover before the GM is ready could be extremely disruptive to immersion.
 
+- **Dim Light:** A lighting level in Visioner/Foundry that typically causes tokens without special vision to be treated as concealed. Dim light corresponds to low-light or shadowed conditions and is used by AVS when determining degrees of observation.
+
+- **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does *not* refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
+
+- **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. Example: tokens are made Foundry-Invisible to all clients for whom they are `Undetected`.
+
+- **Imprecise Sense:** (PF2e definition) An imprecise sense lets you know that a creature is present in the general area but doesn’t reveal its exact square or precise location. In Visioner this typically means the actor can at best achieve a `Concealed` or `Hidden` observation state unless another precise sense is available. (Definition phrased to match PF2e sources such as the official SRD/Nethys descriptions.)
+
+- **Manual Override:** A visibility or cover state explicitly set by a user or as the result of an action that supersedes AVS-computed results for that token-pair. Manual overrides are stored in token flags and are tracked by the Change Validation Manager so the GM may later accept AVS recomputation or retain the override.
+
+- **Observer:** Within a token-pair, the observer is the token observing a target.
+
+- **Override (AVS):** A flagged state on a token-pair that supersedes AVS. Overrides may be created manually by a GM (Manual Override) or set by accepting a Visioner action recommendation; the Change Validation Manager helps identify when those overrides no longer match AVS's expected state.
+
+- **Precise Sense:** (PF2e definition) A precise sense pinpoints a creature’s location to a specific square or exact position, enabling the observer to determine the creature’s exact location. In Visioner a precise sense can allow an actor to achieve an `Observed` state even when vision is otherwise impaired. (Definition paraphrased from official PF2e sources such as the SRD/Nethys.)
+
+- **Quick Edit:** Streamlined dialog used to quickly manage vision and cover for a single token pair between a selected token and a targeted token in Foundry.
+
 - **Recommendation:** Module-derived suggestions for upgrading or downgrading visibility or cover states, or for removing AVS overrides.
+
+- **Special Senses:** Collective term for non-visual detection methods (for example tremorsense, lifesense, echolocation). In Visioner these senses are considered alongside vision when AVS determines observation states; each special sense may be configured as Precise or Imprecise on an actor which affects the observation outcome.
 
 - **Target:** Within a token-pair, the target is the token being observed. This is not to be confused with a targeted token within Foundry, or the target of an action within pf2e. When Foundry or gameplay targets are spoken of in the wiki, we may say visibility-target or cover-target for the purpose of disambiguation.
 
 - **Token-Pair:** A single conditional relationship between two tokens with regard to visibility or cover.
 
-- **Visioner Manager:** Main UI Dialog that can be called up by GM-role users at any time. It shows and manages booth visibility and cover token-pair relationships.
+- **Visioner Manager:** Main UI Dialog that can be called up by GM-role users at any time. It shows and manages both visibility and cover token-pair relationships.
 
-- **Quick Edit:** Streamlined dialog used to quickly manage vision and cover for a single token pair between a selected token and a targeted token in Foundry.
+- **Visioner Visibility:** A type of scene region that enforces a hard visibility override (Observed, Concealed, Hidden, or Unobserved) when configured and applied to tokens entering or within the region. Unlike AVS Concealment, Visioner Visibility regions use Foundry scene region events (for example Token Enters / Token Exits) to apply their behavior.
