@@ -5,7 +5,7 @@ Wall segments opened using Foundry Wall Controls are granted a new Visioner-spec
 <!-- markdownlint-disable MD033 -->
 <table>
   <tr>
-    <td style="width:580px; vertical-align:top; padding-right:16px;">
+    <td style="width:680px; vertical-align:top; padding-right:16px;">
       <img src="images/actions/seek_wall_settings.png" alt="Wall Settings" style="max-width:100%; height:auto; display:block;" />
     </td>
     <td style="vertical-align:middle;">
