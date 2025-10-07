@@ -34,29 +34,6 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 | **Invisible** | Target     | The target is invisible to vision; other senses may still detect it.   |
 | **Silence**   | Area       | An area effect that blocks echolocation and hearing within the zone.   |
 
-## How Visioner Chooses Senses
-
-**Priority order:**
-
-1. Vision (if not blinded/invisible)
-2. Tremorsense (if on ground)
-3. Lifesense (if living/undead)
-4. Echolocation (if not deafened)
-5. Hearing (if not deafened)
-6. Scent
-
-**Uses the first sense that works.**
-
-## Vision Details
-
-### Lighting Rules
-
-Visioner checks **three** lighting sources and uses the **darkest**:
-
-- Observer's location
-- Target's location
-- Ray between them
-
 ## For the Seek Action
 
 - **Senses configured as Imprecise** → Hidden at best
