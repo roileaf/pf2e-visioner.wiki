@@ -109,7 +109,7 @@ The following internal terminology may prove useful to advanced users:
 
 - **Precise Sense:** (PF2e definition) A precise sense pinpoints a creature’s location to a specific square or exact position, enabling the observer to determine the creature’s exact location. In Visioner a precise sense can allow an actor to achieve an `Observed` state even when vision is otherwise impaired.
 
-- **Quick Edit:** Streamlined dialog used to quickly manage vision and cover for a single token pair between a selected token and a targeted token in Foundry.
+- **Quick Edit:** Streamlined dialog used to quickly manage vision and cover for a single token pair or for applying the same bulk change between multiple token pairs. Select observers and foundry-target targets and use the abridged dialog to apply.
 
 - **Recommendation:** Module-derived suggestions for upgrading or downgrading visibility or cover states, or for removing AVS overrides.
 
