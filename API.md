@@ -8,9 +8,7 @@ Access the API via:
 const api = game.modules.get('pf2e-visioner')?.api;
 ```
 
-All methods are available on the `api` object. Where a method must be awaited, the method title is suffixed with " (async)".
-
----
+All methods are available on the `api` object.
 
 ## Overview
 
@@ -281,9 +279,3 @@ await api.setVisibility(observerId, targetId, 'hidden');
 // Use autoVisibility helper
 api.autoVisibility.recalculateAll();
 ```
-
----
-
-If you need a more detailed per-method example or want the file adjusted for the wiki (frontmatter, anchors, etc.), tell me which format you prefer and I will update the file.
-
-Generated from module source: `scripts/api.js` (public export surface).
