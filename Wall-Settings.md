@@ -3,9 +3,22 @@
 Wall segments opened using Foundry Wall Controls are granted a new Visioner-specific menu allowing you to set flags, such as making the wall hidden (discoverable through the [Seek action](Actions.md#seeking-for-hidden-walls-and-secret-doors),) setting a stealth DC, and specifying what degree of [cover](Auto‐Cover.md#walls-and-cover) the wall grants.
 
 <!-- markdownlint-disable MD033 -->
-| Wall Settings | Description |
-| --- | --- |
-| ![Wall Settings](images/actions/seek_wall_settings.png) | **Cover:** Overrides the auto-cover system when the ray passes through a given segment, allowing you to force a degree of cover from that wall. <br><br> **Hidden Wall:** Toggling the wall as hidden marks it to Visioner as discoverable by the Seek action. Successful Seek rolls including that wall segment will highlight it with a luminescent PIXI overlay to the seeker, alerting them to the fact they have discovered a hidden wall or door.<br> <br> **Wall Identifier:** Acts as a way for the GM to quickly identify and reference wall segments without needing to refer to their UUID. Wall identifiers can be used to chain discovery of one wall segment to another using connected walls (see below.) <br> <br> **Stealth DC:** Allows each wall segment customized to have its own custom DC value. If left blank, the default DC specified in settings is used. <br> <br> **Connected Walls:** Allows discovery of one wall segment to chain to other wall segments. Note that this relationship is one-way - to make the relationship two way you will need to also fill out the connected walls field on the other wall(s). |
+<table>
+  <tr>
+    <td style="width:380px; vertical-align:top; padding-right:16px;">
+      <img src="images/actions/seek_wall_settings.png" alt="Wall Settings" style="max-width:100%; height:auto; display:block;" />
+    </td>
+    <td style="vertical-align:middle;">
+      <ul style="margin:0; padding-left:1.25em;">
+        <li style="margin-bottom:1.3rem;"><strong>Cover:</strong> Overrides the Auto-Cover system when the ray between an observer and a target passes through this segment; use to force a degree of cover.</li>
+        <li style="margin-bottom:1.3rem;"><strong>Hidden Wall:</strong> Mark the wall as discoverable via the Seek action. Successfully discovered segments show a luminescent PIXI overlay to the seeker.</li>
+        <li style="margin-bottom:1.3rem;"><strong>Wall Identifier:</strong> A human-friendly identifier for quick reference and for chaining discovery to other wall segments.</li>
+        <li style="margin-bottom:1.3rem;"><strong>Stealth DC:</strong> A custom DC for discovering this wall with Seek. If blank, the global default from Settings applies.</li>
+        <li><strong>Connected Walls:</strong> One-way links to other wall segments that should be discovered when this segment is found. To make a two-way relationship, set the connection on the other segment as well.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 <!-- markdownlint-enable MD033 -->
 
 **Visioner also adds a full Wall Settings window, accessible through Foundry Wall Controls in the sidebar:**
