@@ -24,6 +24,14 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 > [!IMPORTANT]
 > Each special sense can be configured as **Precise** or **Imprecise** on individual actors in Foundry. Visioner uses your configured precision setting for all calculations.
 
+#### New UI Element - Lifesense
+
+Because lifesense allows users to detect tokens that Foundry would not normally even display, when a foundry-invisible token is detected by lifesense, Visioner adds a cyan PIXI box around the spaces the token occupies to show that a creature is within its range. Such a creature (or creatures) may be targeted and un-targeted by `right-clicking` (`SHIFT` + `right-click` to select multiples). Once a creature is selected the cyan box will change color to reflect its disposition.
+
+| Lifesense GUI - Un-Targeted | Lifesense GUI - Targeted |
+| --------------------------- | ------------------------ |
+| ![Lifesense GUI un-targeted](images/senses/lifesense-untargeted.png) | ![Lifesense GUI Targeted](images/senses/lifesense-targeted.png) |
+
 ### Conditions
 
 | Condition     | Applies to | Effect                                                                 |
