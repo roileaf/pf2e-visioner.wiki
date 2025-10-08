@@ -79,6 +79,11 @@ The Seek action will function slightly differently depending on the state of rel
 
   ![Seek Results Buttons](images/actions/seek_range_chat.png)
 
+> [!NOTE]
+> If both the template and the seek range are disabled in settings, the range is effectively limited by the filters on the Results Dialog.
+>
+> _e.g._ checking Limit by Viewport will effectively limit the Seek to the screen of the GM when they open the Results Dialog
+
 **Opening the dialog yields a results window similar to those of other actions:**
 
 ![Seek Results](images/actions/seek_results_dialog.png)
@@ -112,8 +117,7 @@ DC and Minimum Proficiency are set on the token configuration window, under PF2E
 
 Visioner adds the ability to flag segments of hidden walls or doors with a DC for the seek template.
 
-> [!NOTE]
-> Please see [Wall Settings](Wall-Settings) for more information regarding setting up walls and secret doors for discovery using Seek.
+Please see [Wall Settings](Wall-Settings) for more information regarding setting up walls and secret doors for discovery using Seek.
 
 ## Sneak
 
