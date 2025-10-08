@@ -59,11 +59,11 @@ Sets a default Stealth DC for Loot Actors. Stealth DC's may be overwritten on a 
 
 #### Hidden Walls Settings
 
-Allows the GM to mark wall segments as hidden from players. This does not have a visual impact on the player view, but provides for a way for players to discover hidden walls and doors using the Seek action. Hidden walls are marked as discovered using a luminescent PIXI overlay on the wall segment, signalling to the player that they have found something. For more information about using Visioner's tools to customize wall segments with this setting enabled [see here](Wall-Settings.md).
+Allows the GM to mark wall segments as hidden from players. This does not have a visual impact on the player view, but provides for a way for players to discover hidden walls and doors using the Seek action. Hidden walls are marked as discovered using a luminescent PIXI overlay on the wall segment, signalling to the player that they have found something. For more information about using Visioner's tools to customize wall segments with this setting enabled [see here](Wall-Settings).
 
 #### Wall Stealth DC
 
-Sets a default Stealth DC for hidden walls. Stealth DCs may be overwritten on a per-wall basis using additional settings injected into Foundry's wall segment configuration window, or by using Visioner's [Wall Settings](Wall-Settings.md) dialog
+Sets a default Stealth DC for hidden walls. Stealth DCs may be overwritten on a per-wall basis using additional settings injected into Foundry's wall segment configuration window, or by using Visioner's [Wall Settings](Wall-Settings) dialog
 
 ### Advanced Seek Options
 

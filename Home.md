@@ -12,17 +12,17 @@ While GMs are more than welcome to accept auto-cover and visibility calculations
 
 ## Basics - Visioner Manager and Action Dialogs
 
-The scope of pf2e Visioner is fairly comprehensive, but the core features are few and straightforward. Many users will be able to leverage most functionality they need by familiarizing themselves with the [Visioner Manager](Visioner-Manager.md) - the core menu for manually adjusting observation and cover pair relationships between tokens, and understanding the additions the module makes to various stealth and cover related system [actions.](Actions.md)
+The scope of pf2e Visioner is fairly comprehensive, but the core features are few and straightforward. Many users will be able to leverage most functionality they need by familiarizing themselves with the [Visioner Manager](Visioner-Manager) - the core menu for manually adjusting observation and cover pair relationships between tokens, and understanding the additions the module makes to various stealth and cover related system [actions.](Actions)
 
 ## Hover Tooltips
 
 ### Observation and Vision Tooltips
 
-Visioner implements tooltips to show observation states and the [sense used for perception](Senses.md#sense-icons) at a glance. These tooltips show badges above other tokens when you hover over one.
+Visioner implements tooltips to show observation states and the [sense used for perception](Senses#sense-icons) at a glance. These tooltips show badges above other tokens when you hover over one.
 
 ![Hover Tooltips](images/home/hover-tooltips.png)
 
-By default, the GM sees tooltips but other users may have them enabled in the [settings.](Settings.md) Visibility/ Observation Tooltips act on mouse hover. **By default tooltips are turned off for players.** You may have one token selected but quickly hover over another token to better understand its observation relationships. Tooltips do not override visibility shapes in Foundry, so regular players will not see tokens or tooltips that they are unable to see through their token vision. Even with tooltips enabled, players will not see indicators for undetected tokens.
+By default, the GM sees tooltips but other users may have them enabled in the [settings.](Settings) Visibility/ Observation Tooltips act on mouse hover. **By default tooltips are turned off for players.** You may have one token selected but quickly hover over another token to better understand its observation relationships. Tooltips do not override visibility shapes in Foundry, so regular players will not see tokens or tooltips that they are unable to see through their token vision. Even with tooltips enabled, players will not see indicators for undetected tokens.
 
 #### Target Mode
 
@@ -43,7 +43,7 @@ GMs may also hold a keybind (default `O`) to show the opposite perspective.
 
 ![Tool Tip Observer Keybind](images/home/tooltip-observer-keybind.png)
 
-In the above case the [Automatic Vision System](AVS.md) is enabled, so the dimly lit tokens are concealed to Erzen.
+In the above case the [Automatic Vision System](AVS) is enabled, so the dimly lit tokens are concealed to Erzen.
 
 ### Cover Tooltip
 

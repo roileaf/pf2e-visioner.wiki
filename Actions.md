@@ -5,7 +5,7 @@ PF2e Visioner adds functionality to the chat cards of several roll types and act
 
 Actions that produce a Results Dialog, (which allows the GM to exert discretion over recommended vision state changes) also generate an `Apply Changes` button (which accepts all auto-generated recommendations, sight-unseen.)
 
-A description of the _standard_ flow for each of these actions follows below. Visioner may make some modifications to some of the workflows described when the actor taking the action has a [feat or class feature](Feats-and-Features.md) that affects the way the action works for them.
+A description of the _standard_ flow for each of these actions follows below. Visioner may make some modifications to some of the workflows described when the actor taking the action has a [feat or class feature](Feats-and-Features) that affects the way the action works for them.
 
 ## Results Dialogs
 
@@ -113,7 +113,7 @@ DC and Minimum Proficiency are set on the token configuration window, under PF2E
 Visioner adds the ability to flag segments of hidden walls or doors with a DC for the seek template.
 
 > [!NOTE]
-> Please see [Wall Settings](Wall-Settings.md) for more information regarding setting up walls and secret doors for discovery using Seek.
+> Please see [Wall Settings](Wall-Settings) for more information regarding setting up walls and secret doors for discovery using Seek.
 
 ## Sneak
 
@@ -140,12 +140,12 @@ Visioner determines that movement has ended when the GM uses `Open Sneak Results
 
 ![Sneak Results](images/actions/sneak_results.png)
 
-- An information chip in the header will call out the max distance the token was allowed to move while sneaking given the type of movement taken. Additional information for the GM to consider regarding [feats and class features](Feats-and-Features.md) may also be found in the header area.
+- An information chip in the header will call out the max distance the token was allowed to move while sneaking given the type of movement taken. Additional information for the GM to consider regarding [feats and class features](Feats-and-Features) may also be found in the header area.
 - If AVS and Auto-Cover are enabled, Visioner uses them to test that the prerequisites for the Sneak action are met at the start and end positions of the movement. If either test fails, sneak cannot be performed against that token and the visibility state recommendation will default to `observed`. The GM may override this detection by clicking the large green or red button in the appropriate column, and recommended results will adjust accordingly.
 - Cover bonus should be applied to the roll if a degree of cover is maintained over the course of the entire movement, by RAW. Due to technical limitations and the likelihood that player paths may confuse the automation, cover bonuses for Sneak must currently be manually applied by the GM.
 
 > [!IMPORTANT]
-> For AVS users: While a token is moving under Sneak, [Change Validation Manager](Change-Validation-Manager.md) treats that token as unobservable and will not prompt to remove overrides affecting it. Other tokens remain subject to AVS prompts as normal. If the sneaking token gains full line of sight to a hidden or unobserved token while moving, Change Validation Manager will still prompt the GM to decide whether the token should be revealed.
+> For AVS users: While a token is moving under Sneak, [Change Validation Manager](Change-Validation-Manager) treats that token as unobservable and will not prompt to remove overrides affecting it. Other tokens remain subject to AVS prompts as normal. If the sneaking token gains full line of sight to a hidden or unobserved token while moving, Change Validation Manager will still prompt the GM to decide whether the token should be revealed.
 
 ## Take Cover
 
