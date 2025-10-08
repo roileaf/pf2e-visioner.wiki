@@ -4,6 +4,25 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 
 ## Quick Reference
 
+### Sense Icons
+
+**In several GUI interfaces (e.g hover tooltips and the Seek Action Dialog) the following icons are used to show what sense is being used by one token to perceive another:**
+
+<!-- markdownlint-disable MD033 -->
+| **Sense** | **Icon** |
+| --- | --- |
+| Tremorsense | <img src="images/senses/sense-icon-tremorsense.png" alt="Tremorsense" style="width:36px; height:auto;" /> |
+| Lifesense | <img src="images/senses/sense-icon-lifesense.png" alt="Lifesense" style="width:36px; height:auto;" /> |
+| Scent | <img src="images/senses/sense-icon-scent.png" alt="Scent" style="width:36px; height:auto;" /> |
+| Hearing | <img src="images/senses/sense-icon-hearing.png" alt="Hearing" style="width:36px; height:auto;" /> |
+| Greater Darkvision | <img src="images/senses/sense-icon-greaterdarkvision.png" alt="Greater Darkvision" style="width:36px; height:auto;" /> |
+| Darkvision | <img src="images/senses/sense-icon-darkvision.png" alt="Darkvision" style="width:36px; height:auto;" /> |
+| Low Light Vision | <img src="images/senses/sense-icon-lowlightvision.png" alt="Low Light Vision" style="width:36px; height:auto;" /> |
+| See Invisibility | <img src="images/senses/sense-icon-seeinvisibility.png" alt="See Invisibility" style="width:36px; height:auto;" /> |
+| Vision/ Light Perception | <img src="images/senses/sense-icon-vision.png" alt="Vision" style="width:36px; height:auto;" /> |
+| Echolocation | <img src="images/senses/sense-icon-echolocation.png" alt="Echolocation" style="width:36px; height:auto;" /> |
+<!-- markdownlint-enable MD033 -->
+
 ### Vision Types & Lighting
 
 | Vision Type            | Bright Light | Dim Light    | Darkness    | Magical Darkness (Rank 4+) |

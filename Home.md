@@ -18,7 +18,7 @@ The scope of pf2e Visioner is fairly comprehensive, but the core features are fe
 
 ### Observation and Vision Tooltips
 
-Visioner implements tooltips to show observation states at a glance. These tooltips show badges above other tokens when you hover over one.
+Visioner implements tooltips to show observation states and the [sense used for perception](Senses.md#sense-icons) at a glance. These tooltips show badges above other tokens when you hover over one.
 
 ![Hover Tooltips](images/home/hover-tooltips.png)
 
