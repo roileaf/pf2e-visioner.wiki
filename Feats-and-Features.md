@@ -42,6 +42,10 @@ Requires [Swift Sneak](#swift-sneak)
 - Chip added to Hide and Sneak Results dialog informing GM that recommendations may be modified by feat
 - Within results dialogs: prerequisites for Hide, and End Position prerequisites for sneak, are ignored for the purpose of validating the roll result.
 
+### Petal Step
+
+- Negates the ability to be observed by tremorsense
+
 ### Sense the Unseen
 
 - The Seek dialog will show a special Reactions button that allows the GM to apply a reaction actions on the outcomes, when conditions are met.
