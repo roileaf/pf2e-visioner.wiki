@@ -10,7 +10,7 @@ Both visibility and cover states may be viewed and manipulated, and each of thos
 
 ![Quick Edit](images/visioner-manager/quick_edit.png)
 
-The Quick edit dialog is a lightweight version of the Visioner Manager which provides for making rapid manual adjustments to vision or cover states. The dialog may be brought up using a UI button injected into the Token Controls of the Foundry sidebar:
+The Quick edit dialog is a lightweight version of the Visioner Manager which provides for making rapid manual adjustments to vision or cover states. The dialog may be brought up using a UI button injected into the Token Controls of Foundry Scene Controls:
 
 ![UI Button](images/visioner-manager/quick_edit_ui_button.png)
 

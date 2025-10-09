@@ -19,11 +19,11 @@ Adds a button to Foundry's token HUD for quick access to the Visioner Manager. W
 
 #### Visioner Scene Controls
 
-Adds Visioner-specific features to to Token and Wall controls in the Foundry sidebar
+Adds Visioner-specific features to to Token and Wall Controls in the Foundry Scene Controls
 
 #### Visioner Quick Edit Button
 
-Adds a button to the Token Controls of the Foundry sidebar that opens the Visioner Quick Edit tool. When disabled, the tool may still be accessed with a keybind
+Adds a button to the Token Controls of the Foundry Scene Controls that opens the Visioner Quick Edit tool. When disabled, the tool may still be accessed with a keybind
 
 ### Visioner Manager Settings
 
