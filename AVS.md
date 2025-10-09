@@ -32,15 +32,7 @@ As tokens move between different levels of light, users with Visioner [tooltips]
 > [!NOTE]
 > oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection, adds flat checks for concealment and hidden, and provides a heat-map for lighting conditions that many GMs may find useful
 
-## Darkness
-
-Pathfinder 2e's rules pertaining to areas covered by a source of magical darkness are more complex than Foundry's dark-source tool provides for natively. Visioner extends the functionality of darkness sources to allow for smooth interaction with pf2e rules.
-
-**Visioner adds a checkbox to the light source dialog box when `Is Darkness Source` is enabled:**
-
-![Darkness Source Dialog](images/avs/darkness-dialog.png)
-
-Checking the `Treat as Heightened Darkness (rank 4+)` box will ensure that tokens with Dark Vision are seeing other tokens as concealed while inside or peering into or through the darkened area, whereas only tokens with Greater Dark Vision are granted immunity.
+[Light sources and darkness sources](Light-Conditions) can be individually configured, as well as the way Visioner uses ambient lighting conditions to determine which tokens are dimly-lit.
 
 ## AVS and Regions
 
