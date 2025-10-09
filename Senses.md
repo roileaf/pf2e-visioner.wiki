@@ -1,8 +1,5 @@
-# Special Senses Guide for GMs
-
-Quick reference for how vision and special senses work in PF2E Visioner.
-
-## Quick Reference
+<!-- markdownlint-disable MD041 -->
+## Senses Guide for GMs
 
 ### Sense Icons
 
@@ -32,6 +29,8 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 | **Darkvision**         | ✅ Observed  | ✅ Observed  | ✅ Observed | ⚠️ Concealed               |
 | **Greater Darkvision** | ✅ Observed  | ✅ Observed  | ✅ Observed | ✅ Observed                |
 
+All vision types are blocked by the Blinded condition.
+
 ### Special Senses
 
 | Sense            | Default Precision | Invisible? | Through Walls? | Limitations                                 |
@@ -45,13 +44,17 @@ Quick reference for how vision and special senses work in PF2E Visioner.
 
 #### New UI Element - Lifesense
 
-Because lifesense allows users to detect tokens that Foundry would not normally even display, when a foundry-invisible token is detected by lifesense, Visioner adds a cyan PIXI box around the spaces the token occupies to show that a creature is within its range. Such a creature (or creatures) may be targeted and un-targeted by `right-clicking` (`SHIFT` + `right-click` to select multiples). Once a creature is selected the cyan box will change color to reflect its disposition.
+Lifesense allows users to detect tokens that Foundry would not normally even display, which would block users lacking GM Vision from properly targeting and interacting with them.
+
+When a foundry-invisible token is detected by lifesense, Visioner adds a cyan PIXI box around the spaces the token occupies to show that a creature is within its range. Such a creature may be targeted and un-targeted by `right-clicking` (`SHIFT` + `right-click` for multiples). Once a creature is selected, the cyan box will change color to reflect the target's disposition.
 
 | Lifesense GUI - Un-Targeted | Lifesense GUI - Targeted |
 | --------------------------- | ------------------------ |
 | ![Lifesense GUI un-targeted](images/senses/lifesense-untargeted.png) | ![Lifesense GUI Targeted](images/senses/lifesense-targeted.png) |
 
 ### Conditions
+
+**The following list details pf2e system conditions that Visioner accounts for when determining which is a token's current "best sense" as well as what degree of observation that sense is capable of:**
 
 | Condition     | Applies to | Effect                                                                 |
 | ------------- | ---------- | ---------------------------------------------------------------------- |
@@ -63,7 +66,9 @@ Because lifesense allows users to detect tokens that Foundry would not normally 
 
 ## For the Seek Action
 
-- **Senses configured as Imprecise** → Hidden at best
-- **Senses configured as Precise** → Can achieve Observed
-- **Vision** → Always precise (can achieve Observed)
-- Feat badges show active abilities
+When Visioner makes recommended [Seek](Actions#seek) results, they will correspond to the most capable sense the Seeker currently has, including accounting for conditions.
+
+- **Senses configured as Precise** → Result can be Observed
+- **Senses configured as Imprecise** → Result can be Hidden at best
+
+As with all action results recommendations the results of Seek can be altered easily by the GM before accepting.

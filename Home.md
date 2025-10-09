@@ -1,6 +1,6 @@
 # Overview
 
-PF2e Visioner is a comprehensive suite of tools that provides GMs and players a high level of control over relational vision and cover in the Pathfinder 2e system for Foundry. Visioner is designed to greatly improve the quality of life for GMs and players who interact with stealth and cover mechanics to a high degree. In addition to tracking degrees of observation and cover between individual tokens, the module introduces powerful automated systems for both cover and vision to significantly streamline the process of applying effects that interact with the PF2e system.
+PF2e Visioner provides GMs and players a control over relational vision and cover in the Pathfinder 2e system for Foundry. The module is designed to greatly improve the quality of life for GMs and players who want to fully interact with Pathfinder's stealth and cover mechanics. In addition to tracking degrees of observation and cover between individual tokens, the module introduces powerful automated systems for both cover and vision to significantly streamline the process of applying effects that interact with the PF2e system.
 
 ## Important Note Regarding Automation
 
@@ -8,7 +8,7 @@ PF2e Visioner's fully automated subsystems use information hard-coded into the w
 
 ***These systems are easily toggled off in settings and are designed to be as easy to override as possible.*** We realize that no scene can be pre-hardcoded with all the information needed to replace the creative interpretation of a map and GM discretion. The automation systems are designed to provide recommended rules-informed baseline values to save GMs even more time and effort managing visibility and cover - they are not intended to replace the adjudication process entirely.
 
-While GMs are more than welcome to accept auto-cover and visibility calculations unconditionally at times to expedite and streamline gameplay, please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask you to consider this both as you play and in bug-reporting and feature requests.
+Some users may want to accept auto-cover and visibility calculations unconditionally at times to expedite and streamline gameplay, but please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask you to consider this both as you play and in bug-reporting and feature requests.
 
 ## Basics - Visioner Manager and Action Dialogs
 
@@ -18,7 +18,7 @@ The scope of pf2e Visioner is fairly comprehensive, but the core features are fe
 
 ### Observation and Vision Tooltips
 
-Visioner implements tooltips to show observation states and the [sense used for perception](Senses#sense-icons) at a glance. These tooltips show badges above other tokens when you hover over one.
+Visioner implements tooltips to show observation states and the [sense](Senses#sense-icons) used for perception at a glance. These tooltips show badges above other tokens when you hover over one.
 
 ![Hover Tooltips](images/home/hover-tooltips.png)
 
@@ -55,24 +55,23 @@ Visioner provides another keybind (default `G`) to quickly show cover relationsh
 
 ### Cover Visualization
 
-Cover visualization allows you to view a heatmap overlay showing areas and degree of cover from a target (hovered) from the perspective of a selected token. Further information can be found [in the Cover section of the wiki.](Cover#cover-visualization-grid-overlay)
+Cover visualization allows you to view a heatmap overlay showing areas and degree of cover from a target (hovered) from the perspective of a selected token. Further information can be found in the [Cover](Cover#cover-visualization-grid-overlay) section of the wiki.
 
 ### Permissions
 
 #### GM Users
 
 - Can always see tooltips when **Enable Hover Tooltips** is on
-- Full access to both target and observer modes
+- Fully visible target view on hover, Observer mode with keybind
 - Can see tooltips for all tokens regardless of ownership
 
 #### Player Users
 
 - Require both **Enable Hover Tooltips** AND **Allow Player Tooltips** to be enabled by GM
-- **Observer Mode (O key)**: Always allowed when tooltips are enabled - shows how their tokens see others
-- **Target Mode (hover)**: Only works for tokens they own, unless **Block Player Target Tooltips** is disabled
-- **Alt Key**: Shows target-mode overlay for their controlled tokens only
+- Observer Mode (default hover for players): Always allowed when tooltips are enabled - shows how their tokens see others
+- Player Target Mode (ALT): Only works for tokens they own, unless **Block Player Target Tooltips** is disabled
 
-### Table of Default Tooltip and Visualization Shortcuts
+### Default Keybinds
 
 | Key     | Action                                             |
 | ------- | -------------------------------------------------- |
