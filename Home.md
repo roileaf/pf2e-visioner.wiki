@@ -29,15 +29,15 @@ By default, the GM sees tooltips but other users may have them enabled in the [s
 **By default, tooltips quickly show how target tokens appear to an observer being hovered over:**
 
 > [!IMPORTANT]
-> When players without GM privileges have tooltips enabled, they are restricted to observer mode to mitigate meta-game information.
+> When players without GM privileges have tooltips enabled, they are restricted to observer view to mitigate meta-game information.
 
 | GM View | Token View |
 | --- | --- |
 |![Tooltip Target GM](images/home/tooltip-target-gm.png) | ![Tooltip Target Token-Vision](images/home/tooltip-target-token-vision.png) |
 
-#### Observer Mode
+#### Observer View
 
-GMs may also hold a keybind (default `O`) to show the opposite perspective.
+GMs may also hold a keybind (default `O`) to show how the hovered token perceives others.
 
 **In the following figure, holding the keybind while hovering over Erzen illustrates how the tokens in low-light appear to him:**
 
@@ -52,6 +52,10 @@ Visioner provides another keybind (default `G`) to quickly show cover relationsh
 **The following figure shows (GM vision turned on) the cover of other tokens from the perspective of the hovered token on the top left:**
 
 ![Tooltip Cover](images/home/tooltip-cover.png)
+
+### Cover Visualization
+
+Cover visualization allows you to view a heatmap overlay showing areas and degree of cover from a target (hovered) from the perspective of a selected token. Further information can be found [in the Cover section of the wiki.](Cover#cover-visualization-grid-overlay)
 
 ### Permissions
 
@@ -72,7 +76,7 @@ Visioner provides another keybind (default `G`) to quickly show cover relationsh
 
 | Key     | Action                                             |
 | ------- | -------------------------------------------------- |
-| **Alt** | Show target-mode overlay for all controlled tokens |
+| **Alt** | Player target mode overlay (controlled tokens only)|
 | **O**   | Toggle observer mode while held                    |
 | **G**   | Show Auto-Cover Overlay                            |
 | **Y**   | Cover Visualization                                |

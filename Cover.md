@@ -45,9 +45,9 @@ In Roll Dialog cover overrides, the cover level calculated by the system will be
 
 ### Cycle Token Cover
 
-![Cycle Token Cover](images/cover/cycle-cover-button.png) ![Cycle Cover None](images/cover/cycle-cover-none.png) ![Cycle Cover Lesser](images/cover/cycle-cover-lesser.png) ![Cycle Cover Std](images/cover/cycle-cover-standard.png) ![Cycle Cover Greater](images/cover/cycle-cover-greater.png)
+Cycle Token cover is a button added to Token Controls in Scene Tools, and provides a quick way of overriding the level of cover an actor token **_grants._** Auto cover is sophisticated enough to apply RAW regarding large tokens granting more cover than smaller tokens but this feature provides a way of accounting for GM fiat for particular tokens.
 
-The cycle token cover button on the Token Controls is a quick way of overriding the level of cover an actor token **_grants._** Auto cover is sophisticated enough to apply RAW regarding large tokens granting more cover than smaller tokens but this feature provides a way of accounting for GM fiat for particular tokens.
+![Cycle Token Cover](images/cover/cycle-cover-button.png) ![Cycle Cover None](images/cover/cycle-cover-none.png) ![Cycle Cover Lesser](images/cover/cycle-cover-lesser.png) ![Cycle Cover Std](images/cover/cycle-cover-standard.png) ![Cycle Cover Greater](images/cover/cycle-cover-greater.png)
 
 ### Cover Visualization (Grid Overlay)
 
