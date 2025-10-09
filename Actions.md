@@ -92,10 +92,6 @@ The Seek results dialog differs in that the visibility states column changes how
 
 In addition, Seek is particularly interesting because in addition to seeking to improve visibility on character tokens, Visioner provides using Seek on Loot Tokens and Hazards with a stealth DC, and even adds properties to hidden walls and doors to allow players to discover them with the Seek action.
 
-**Because Seek is not limited to the sense of sight alone, a chip in the header can be hovered over to show what precise and imprecise senses are available to the actor performing the action, as well as which sense was used for the results:**
-
-![Seek Results Sense Chip](images/actions/seek_results_senses.png)
-
 ### Seeking for Loot and Hazard Tokens
 
 Any token with a Stealth DC is potentially interactable with the Visioner Seek interface. Due to the technical limitations of needing to respect Foundry-Hidden tokens, loot actor tokens and hazards you wish to make discoverable through the action will need to be set up in advance:
