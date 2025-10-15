@@ -14,13 +14,15 @@ Some users may want to accept auto-cover and visibility calculations uncondition
 
 The scope of pf2e Visioner is fairly comprehensive, but the core features are few and straightforward. Many users will be able to leverage most functionality they need by familiarizing themselves with the [Visioner Manager](Visioner-Manager) - the core menu for manually adjusting observation and cover pair relationships between tokens, and understanding the additions the module makes to various stealth and cover related system [actions.](Actions)
 
+## Visibility State Icons and Tooltips
+
 ### Visibility State Icons
 
 In Dialogs and Tooltips, Visioner makes use of the following FontAwesome icons to represent different visibility states:
 
-| State | Dialog | Tooltip |
+| Dialog State | Dialog | Tooltip |
 | ----- | ------ | ------- |
-| **AVS** | ![AVS Dialog Icon](images/home/vision-state-avs.png) | *not signified with tooltips* |
+| **AVS** | ![AVS Dialog Icon](images/home/vision-state-avs.png) | *no tooltip - vision state granted by AVS will be displayed instead* |
 | **Observed** | ![Observed Dialog Icon](images/home/vision-state-observed.png) | *not signified with tooltips* |
 | **Concealed** | ![Concealed Dialog Icon](images/home/vision-state-concealed.png) | ![Concealed Tooltip Icon](images/home/tooltip-concealed.png) |
 | **Hidden** | ![Hidden Dialog Icon](images/home/vision-state-hidden.png) | ![Hidden Tooltip Icon](images/home/tooltip-hidden.png) |
@@ -33,7 +35,7 @@ In Dialogs and Tooltips, Visioner makes use of the following FontAwesome icons t
 
 ### Observation and Vision Tooltips
 
-Visioner implements tooltips to show observation states and the [sense](Senses#sense-icons) used for perception at a glance. These tooltips show badges above other tokens when you hover over one.
+Visioner implements tooltips to show the observation state between tokens and the [sense](Senses#sense-icons) used for perception at a glance. These tooltips show badges above observing tokens when you hover over a target.
 
 ![Hover Tooltips](images/home/hover-tooltips.png)
 
@@ -43,16 +45,13 @@ By default, the GM sees tooltips but other users may have them enabled in the [s
 
 **By default, tooltips quickly show how target tokens appear to an observer being hovered over:**
 
-> [!IMPORTANT]
-> When players without GM privileges have tooltips enabled, they are restricted to observer view to mitigate meta-game information.
-
 | GM View | Token View |
 | --- | --- |
 |![Tooltip Target GM](images/home/tooltip-target-gm.png) | ![Tooltip Target Token-Vision](images/home/tooltip-target-token-vision.png) |
 
 #### Observer View
 
-GMs may also hold a keybind (default `O`) to show how the hovered token perceives others.
+GMs may also hold a keybind (default `O`) to show how the hovered token perceives others. In other words, tooltips will update to treat the hovered token as the observer and surrounding tokens as its targets.
 
 **In the following figure, holding the keybind while hovering over Erzen illustrates how the tokens in low-light appear to him:**
 
@@ -70,23 +69,23 @@ Visioner provides another keybind (default `G`) to quickly show cover relationsh
 
 ### Cover Visualization
 
-Cover visualization allows you to view a heatmap overlay showing areas and degree of cover from a target (hovered) from the perspective of a selected token. Further information can be found in the [Cover](Cover#cover-visualization-grid-overlay) section of the wiki.
+Cover visualization shows a heatmap overlay showing areas and degree of cover from a target (hovered) from the perspective of a selected token. Further information can be found in the [Cover](Cover#cover-visualization-grid-overlay) section of the wiki.
 
-### Permissions
+### Summary of Permissions
 
 #### GM Users
 
-- Can always see tooltips when **Enable Hover Tooltips** is on
-- Fully visible target view on hover, Observer mode with keybind
-- Can see tooltips for all tokens regardless of ownership
+- Can always see tooltips unless **Enable Hover Tooltips** is explicitly disabled in Settings
+- Fully visible Target View on any token with hover, Observer View with keybind
+- All tokens are owned (GM is permitted to see tooltips for all token relationships) but visibility will be restricted by token vision when token(s) selected in Foundry
 
 #### Player Users
 
-- Require both **Enable Hover Tooltips** AND **Allow Player Tooltips** to be enabled by GM
+- Tooltips must be enabled in settings
 - Observer Mode (default hover for players): Always allowed when tooltips are enabled - shows how their tokens see others
-- Player Target Mode (ALT): Only works for tokens they own, unless **Block Player Target Tooltips** is disabled
+- Player Target Mode (ALT): Must be enabled in settings. Only works for tokens owned by player
 
-### Default Keybinds
+### Summary of Default Keybinds
 
 | Key     | Action                                             |
 | ------- | -------------------------------------------------- |
