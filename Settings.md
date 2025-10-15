@@ -120,3 +120,22 @@ Sets the percentage of the the target token that must be obscured by a wall segm
 #### Wall Greater Cover Settings
 
 Allows the GM to specify whether walls can grant Greater Cover, and if so, the percentage of the target token that must be obscured by a wall segment before Greater Cover is granted. Default is 55%
+
+### A.V.S. Settings
+
+#### Enable Auto-Visibility System
+
+Automatically set visibility flags based on lighting conditions and creature senses. This system will analyze scene lighting token positions, and abilities to determine appropriate visibility states.
+
+#### AVS Changes Indicator Size
+
+Controls the size of the floating AVS Changes indicator button that appears as well as its tooltip.
+
+#### Auto-Visibility Debug Mode
+
+Enable Detailed console logging for AVS. Especially useful for troubleshooting visibility calcs.
+
+#### Disable Line Of Sight Raycasting
+
+Disable LOS Raycasting for Visibility calculations. This means that visibility will only be calculated for selected tokens using their Foundry vision shapes. The results may improve accuracy slightly by removing some edge cases, but darkvision and unselected token results will only use distance and the senses, ignoring walls and other obstacles.  
+*Use if the edge cases are bothering you or players (e.g. sometimes on the absolute edge of token's vision, a finicky LOS center to center raycast will "catch" a wall as an obstruction when moved to the grid square once, but not when moved to the same square from a different position.)*
