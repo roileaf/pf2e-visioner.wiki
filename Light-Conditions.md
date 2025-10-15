@@ -21,7 +21,7 @@ Provided you use a module that adds a selection tool to the Lighting tab of Foun
 ![set-darkness-mode](images/lighting-conditions/set-darkness-mode.png)
 
 > [!IMPORTANT]
-> Selecting multiple light sources is not a Foundry-native feature. Users who do not wish to use unrelated 3rd party modules, such as BaileyWiki's [MassEdit](https://foundryvtt.com/packages/multi-token-edit/), may still individually configure light sources using the Visioner settings in Foundry's light source configuration dialog, but the Darkness Mode button in Scene Controls will not be operational
+> ***Selecting multiple light sources is not a Foundry-native feature. Users who do not wish to use unrelated 3rd party modules, such as BaileyWiki's [MassEdit](https://foundryvtt.com/packages/multi-token-edit/), may still individually configure light sources using the Visioner settings in Foundry's light source configuration dialog, but the Darkness Mode button in Scene Controls will not be operational***
 
 Clicking the button will produce the following Dialog:
 

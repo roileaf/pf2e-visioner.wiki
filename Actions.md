@@ -1,4 +1,5 @@
 <!-- markdownlint-disable MD041 -->
+<!-- markdownlint-disable MD049 -->
 ## Overview
 
 PF2e Visioner adds functionality to the chat cards of several roll types and actions, tying vision state management in with the system. With the exception of Sneak and Seek, chat card callouts are exclusively visible to GM and Assistant GM user types.
@@ -12,7 +13,7 @@ A description of the _standard_ flow for each of these actions follows below. Vi
 Visioner adds a results dialog to actions allowing GMs to easily alter the visibility state of tokens affected by the action. These each resemble the Visioner Manager interface in that they list token pairs, the current visibility state between them, and the recommended visibility state based on the action taken.
 
 > [!NOTE]
-> The token avatars in these dialogs are interactive. Clicking on them will pan the canvas to center on the token represented.
+> ***The token avatars in these dialogs are interactive. Clicking on them will pan the canvas to center on the token represented***
 
 ### Filters
 
@@ -80,9 +81,9 @@ The Seek action will function slightly differently depending on the state of rel
   ![Seek Results Buttons](images/actions/seek_range_chat.png)
 
 > [!NOTE]
-> If both the template and the seek range are disabled in settings, the range is effectively limited by the filters on the Results Dialog.
+> ***If both the template and the seek range are disabled in settings, the range is effectively limited by the filters on the Results Dialog***
 >
-> _e.g._ checking Limit by Viewport will effectively limit the Seek to the screen of the GM when they open the Results Dialog
+> ***e.g. checking Limit by Viewport will effectively limit the Seek to the screen of the GM when they open the Results Dialog***
 
 **Opening the dialog yields a results window similar to those of other actions:**
 
@@ -126,7 +127,7 @@ When a Sneak action is rolled, the chat card will be injected with a callout. Th
 | ![Sneak GM Callout](images/actions/sneak_gm_chat.png) | ![Sneak Player Callout](images/actions/sneak_player_chat.png) |
 
 > [!IMPORTANT]
-> Once a player rolls sneak, their movement is locked in place by an effect until `Start Sneak` is clicked to begin movement. If the action needs to be cancelled (e.g. because of a mis-click) the effect may be removed manually by the GM or the player.
+> ***Once a player rolls sneak, their movement is locked in place by an effect until `Start Sneak` is clicked to begin movement. If the action needs to be cancelled (e.g. because of a mis-click) the effect may be removed manually by the GM or the player.***
 
 Once the `Start Sneak` button is clicked, the player may move their token. While the sneak movement is in progress, an effect on the token informs the player and GM that the token is Foundry-Invisible to all other players. This applies both to allies and opposition. Once the sneak is completely resolved the token will reappear to players according to its Visioner visibility state.
 
@@ -145,7 +146,7 @@ Visioner determines that movement has ended when the GM uses `Open Sneak Results
 - Cover bonus should be applied to the roll if a degree of cover is maintained over the course of the entire movement, by RAW. Due to technical limitations and the likelihood that player paths may confuse the automation, cover bonuses for Sneak must currently be manually applied by the GM.
 
 > [!IMPORTANT]
-> For AVS users: While a token is moving under Sneak, [Change Validation Manager](Change-Validation-Manager) treats that token as unobservable and will not prompt to remove overrides affecting it. Other tokens remain subject to AVS prompts as normal. If the sneaking token gains full line of sight to a hidden or unobserved token while moving, Change Validation Manager will still prompt the GM to decide whether the token should be revealed.
+> ***For AVS users: While a token is moving under Sneak, [Change Validation Manager](Change-Validation-Manager) treats that token as unobservable and will not prompt to remove overrides affecting it. Other tokens remain subject to AVS prompts as normal. If the sneaking token gains full line of sight to a hidden or unobserved token while moving, Change Validation Manager will still prompt the GM to decide whether the token should be revealed.***
 
 ## Take Cover
 

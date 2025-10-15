@@ -1,18 +1,20 @@
 # Overview
 
-PF2e Visioner provides GMs and players a control over relational vision and cover in the Pathfinder 2e system for Foundry. The module is designed to greatly improve the quality of life for GMs and players who want to fully interact with Pathfinder's stealth and cover mechanics. In addition to tracking degrees of observation and cover between individual tokens, the module introduces powerful automated systems for both cover and vision to significantly streamline the process of applying effects that interact with the PF2e system.
+PF2e Visioner provides GMs and players control over relational vision and cover in the Pathfinder 2e system for Foundry. In addition to tracking degrees of observation and cover between individual tokens, the module introduces optional automated systems for both cover and vision, to help streamline the process of applying observation and cover effects.
 
-## Important Note Regarding Automation
+## Important Notes Regarding Automation
 
-PF2e Visioner's fully automated subsystems use information hard-coded into the world, such as walls and lighting on a scene, as well as actor traits and effects, to determine vision states and cover for tokens as their positions and ambient conditions change.
+PF2e Visioner's automated perception and cover systems use information hard-coded into the current scene, such as walls and lighting, as well as actor traits and effects.
 
-***These systems are easily toggled off in settings and are designed to be as easy to override as possible.*** We realize that no scene can be pre-hardcoded with all the information needed to replace the creative interpretation of a map and GM discretion. The automation systems are designed to provide recommended rules-informed baseline values to save GMs even more time and effort managing visibility and cover - they are not intended to replace the adjudication process entirely.
+***These systems are easily toggled off in settings and are designed to be as easy to override as possible while enabled.***
 
-Some users may want to accept auto-cover and visibility calculations unconditionally at times to expedite and streamline gameplay, but please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask you to consider this both as you play and in bug-reporting and feature requests.
+No Foundry scene can be pre-hardcoded with *all* the information needed to replace the creative interpretation of a map or GM discretion. The automation systems are designed to provide recommended rules-informed baselines to save GMs even more time and effort managing visibility and cover - they aren't intended to replace the adjudication process entirely.
+
+Some users may want to accept auto-cover and visibility calculations unconditionally at times to expedite gameplay, but please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask users to consider this both as you play and as you submit bug reports and feature requests.
 
 ## Basics - Visioner Manager and Action Dialogs
 
-The scope of pf2e Visioner is fairly comprehensive, but the core features are few and straightforward. Many users will be able to leverage most functionality they need by familiarizing themselves with the [Visioner Manager](Visioner-Manager) - the core menu for manually adjusting observation and cover pair relationships between tokens, and understanding the additions the module makes to various stealth and cover related system [actions.](Actions)
+The scope of pf2e Visioner is comprehensive, but the core features are few and straightforward. Many users will be able to leverage most of what they need from the module if they are familiar with the [Visioner Manager](Visioner-Manager) - the core menu for manually adjusting observation and cover pair relationships between tokens - and understand the additions we make to stealth and cover related [actions.](Actions)
 
 ## Visibility State Icons and Tooltips
 
@@ -29,7 +31,7 @@ In Dialogs and Tooltips, Visioner makes use of the following FontAwesome icons t
 | **Undetected** | ![Undetected Dialog Icon](images/home/vision-state-undetected.png) | ![Undetected Tooltip Icon](images/home/tooltip-undetected.png) |
 
 > [!NOTE]
-> Other symbols used commonly in Visioner include [cover state icons](Cover#cover-icons) and [sense icons](Senses#sense-icons)
+> ***Other symbols used in Visioner include [sense icons](Senses#sense-icons) that appear near visibility states to indicate what sense is being used to perceive a target, and [cover icons](Cover#cover-icons) which show degrees of cover***
 
 ## Hover Tooltips
 

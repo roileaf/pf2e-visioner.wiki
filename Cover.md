@@ -12,7 +12,7 @@ The following FontAwesome icons are used in various UI elements to represent cov
 | Greater | ![Dialog Greater Cover](images/cover/cover-dialog-icon-greater.png) | ![Tooltip Greater Cover](images/cover/cover-tooltip-greater.png) |
 
 > [!NOTE]
-> The gear icon shown on the tooltips above indicate that cover was manually set using the Visioner Manager Dialog. Cover granted by Visioner's Auto-Cover system will use the same icons, without showing a gear
+> ***The gear icon shown on the tooltips above indicate that cover was manually set using the Visioner Manager Dialog. Cover granted by Visioner's Auto-Cover system will use the same icons, without showing a gear***
 
 ## Auto-Cover
 
@@ -29,7 +29,7 @@ For more information about using Visioner's tools to customize wall segments [se
 ### Wall Height Support
 
 > [!IMPORTANT]
-> Support for wall height and advanced elevation requires the use of other 3rd party modules that are not listed as official dependencies. Visioner currently has been tested with Wall Height and Levels by [theRipper93](theripper93.com) but more extensive testing and bug reporting may be required to ensure vision states work exactly as expected. This documentation will be updated as compatibility continues to be fleshed out.
+> ***Support for wall height and advanced elevation requires the use of other 3rd party modules that are not listed as official dependencies. Visioner currently has been tested with Wall Height and Levels by [theRipper93](theripper93.com) but more extensive testing and bug reporting may be required to ensure vision states work exactly as expected. This documentation will be updated as compatibility continues to be fleshed out***
 
 ## Manual Cover Adjustments
 
@@ -53,7 +53,7 @@ In Roll Dialog cover overrides, the cover level calculated by the system will be
 - For actions taken (such as Hide) where the cover of the origin token from its targets impacts a bonus to the action roll, overriding to a greater level of cover will benefit the origin token.
 
 > [!IMPORTANT]
-> When cover is overridden manually, the cover override buttons will be removed from roll dialogs.
+> ***When cover is overridden manually, the cover override buttons will be removed from roll dialogs***
 
 ![Cover Override Removed](images/cover/cover-override-removed.png)
 
