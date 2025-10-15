@@ -45,7 +45,7 @@ By default, the GM sees tooltips but other users may have them enabled in the [s
 
 #### Target Mode
 
-**By default, tooltips quickly show how target tokens appear to an observer being hovered over:**
+**By default, tooltips quickly show how a target token being hovered over appears to observer tokens within the viewport:**
 
 | GM View | Token View |
 | --- | --- |
