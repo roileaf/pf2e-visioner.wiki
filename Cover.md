@@ -12,7 +12,7 @@ The following FontAwesome icons are used in various UI elements to represent cov
 | Greater | ![Dialog Greater Cover](images/cover/cover-dialog-icon-greater.png) | ![Tooltip Greater Cover](images/cover/cover-tooltip-greater.png) |
 
 > [!NOTE]
-> The gear icon showed on the tooltips above indicate that cover was manually set using the Visioner Manager Dialog. Cover granted by Visioner's Auto-Cover system will use the same icons, without showing a gear
+> The gear icon shown on the tooltips above indicate that cover was manually set using the Visioner Manager Dialog. Cover granted by Visioner's Auto-Cover system will use the same icons, without showing a gear
 
 ## Auto-Cover
 
