@@ -14,6 +14,21 @@ Some users may want to accept auto-cover and visibility calculations uncondition
 
 The scope of pf2e Visioner is fairly comprehensive, but the core features are few and straightforward. Many users will be able to leverage most functionality they need by familiarizing themselves with the [Visioner Manager](Visioner-Manager) - the core menu for manually adjusting observation and cover pair relationships between tokens, and understanding the additions the module makes to various stealth and cover related system [actions.](Actions)
 
+### Visibility State Icons
+
+In Dialogs and Tooltips, Visioner makes use of the following FontAwesome icons to represent different visibility states:
+
+| State | Dialog | Tooltip |
+| ----- | ------ | ------- |
+| **AVS** | ![AVS Dialog Icon](images/home/vision-state-avs.png) | *not signified with tooltips* |
+| **Observed** | ![Observed Dialog Icon](images/home/vision-state-observed.png) | *not signified with tooltips* |
+| **Concealed** | ![Concealed Dialog Icon](images/home/vision-state-concealed.png) | ![Concealed Tooltip Icon](images/home/tooltip-concealed.png) |
+| **Hidden** | ![Hidden Dialog Icon](images/home/vision-state-hidden.png) | ![Hidden Tooltip Icon](images/home/tooltip-hidden.png) |
+| **Undetected** | ![Undetected Dialog Icon](images/home/vision-state-undetected.png) | ![Undetected Tooltip Icon](images/home/tooltip-undetected.png) |
+
+> [!NOTE]
+> Other symbols used commonly in Visioner include [cover state icons](Cover#cover-icons) and [sense icons](Senses#sense-icons)
+
 ## Hover Tooltips
 
 ### Observation and Vision Tooltips

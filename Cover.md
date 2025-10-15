@@ -1,5 +1,19 @@
 <!-- markdownlint-disable MD041 -->
 
+## Cover Icons
+
+The following FontAwesome icons are used in various UI elements to represent cover levels:
+
+| Cover Level | Dialog/ Roll Override | Token Tooltip |
+|-------------|-----------------------|---------------|
+| None | ![Dialog No Cover](images/cover/cover-dialog-icon-none.png) | *No Tooltip for None* |
+| Lesser | ![Dialog Lesser Cover](images/cover/cover-dialog-icon-lesser.png) | ![Tooltip Lesser Cover](images/cover/cover-tooltip-lesser.png) |
+| Standard | ![Dialog Standard Cover](images/cover/cover-dialog-icon-standard.png) | ![Tooltip Standard Cover](images/cover/cover-tooltip-standard.png) |
+| Greater | ![Dialog Greater Cover](images/cover/cover-dialog-icon-greater.png) | ![Tooltip Greater Cover](images/cover/cover-tooltip-greater.png) |
+
+> [!NOTE]
+> The gear icon showed on the tooltips above indicate that cover was manually set using the Visioner Manager Dialog. Cover granted by Visioner's Auto-Cover system will use the same icons, without showing a gear
+
 ## Auto-Cover
 
 Visioner uses a performant and flexible ray-casting algorithm to determine cover between tokens. Cover is granted by wall segments and other tokens. Because RAW provides guidelines for how cover is determined, but leaves much to GM discretion, Visioner's algorithm is customizable through settings, and provides easy opportunity for GMs and players to make overrides on the fly.
@@ -14,8 +28,8 @@ For more information about using Visioner's tools to customize wall segments [se
 
 ### Wall Height Support
 
-> [!NOTE]
-> Wall Height support may be released with 4.0.0 without documentation due to newness, or may be released at a later time
+> [!IMPORTANT]
+> Support for wall height and advanced elevation requires the use of other 3rd party modules that are not listed as official dependencies. Visioner currently has been tested with Wall Height and Levels by [theRipper93](theripper93.com) but more extensive testing and bug reporting may be required to ensure vision states work exactly as expected. This documentation will be updated as compatibility continues to be fleshed out.
 
 ## Manual Cover Adjustments
 
@@ -45,7 +59,7 @@ In Roll Dialog cover overrides, the cover level calculated by the system will be
 
 ### Cycle Token Cover
 
-Cycle Token cover is a button added to Token Controls in Scene Tools, and provides a quick way of overriding the level of cover an actor token **_grants._** Auto cover is sophisticated enough to apply RAW regarding large tokens granting more cover than smaller tokens but this feature provides a way of accounting for GM fiat for particular tokens.
+Cycle Token cover is a button added to Token Controls in Scene Tools, and provides a quick way of overriding the level of cover an actor token ***grants.*** Auto cover is sophisticated enough to apply RAW regarding large tokens granting more cover than smaller tokens but this feature provides a way of accounting for GM fiat for particular tokens.
 
 ![Cycle Token Cover](images/cover/cycle-cover-button.png) ![Cycle Cover None](images/cover/cycle-cover-none.png) ![Cycle Cover Lesser](images/cover/cycle-cover-lesser.png) ![Cycle Cover Std](images/cover/cycle-cover-standard.png) ![Cycle Cover Greater](images/cover/cycle-cover-greater.png)
 
