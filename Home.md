@@ -12,6 +12,9 @@ No Foundry scene can be pre-hardcoded with *all* the information needed to repla
 
 Some users may want to accept auto-cover and visibility calculations unconditionally at times to expedite gameplay, but please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask users to consider this both as you play and as you submit bug reports and feature requests.
 
+> [!WARNING]
+> ***There is a known edge case when AVS is enabled in which tokens on the very edge of another token's Foundry line of sight may have vision states applied by AVS that are inconsistent with how core Foundry measures the visibility of the token. The degree to which this might negatively affect immersion depends on the table, but we strongly encourage you to read about the phenomenon more on the [Known Issues](Known-Issues#avs-line-of-sight-conflict) page of this document***
+
 ## Basics - Visioner Manager and Action Dialogs
 
 The scope of pf2e Visioner is comprehensive, but the core features are few and straightforward. Many users will be able to leverage most of what they need from the module if they are familiar with the [Visioner Manager](Visioner-Manager) - the core menu for manually adjusting observation and cover pair relationships between tokens - and understand the additions we make to stealth and cover related [actions.](Actions)

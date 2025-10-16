@@ -1,8 +1,16 @@
 <!-- markdownlint-disable MD041 -->
+## Overview
 
 The Visioner Manager provides a centralized location for GMs to manage token visibility and cover. Bring up the token manager by selecting any token and using the assigned hotkey (CTL+SHIFT+V by default).
 
 Both visibility and cover states may be viewed and manipulated, and each of those either as the Observer or as the Target.
+
+> [!IMPORTANT]
+> ***AUTO-COVER / AVS USERS:***  
+> ***Visioner Manager updates the `Current State` column of the visibility tab to reflect the AVS assigned degree of observation***  
+> ***However, Visioner Manager DOES NOT currently communicate Auto-Cover levels in the cover tab. You may set cover levels manually here, but the cover level highlighted when bringing up the Visioner Manager will only show a degree of cover if it was assigned manually***
+
+## Visioner Manager UI
 
 ![Visioner Manager](images/visioner-manager/visioner-manager.png)
 

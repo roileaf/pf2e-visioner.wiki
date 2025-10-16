@@ -29,7 +29,7 @@ Adds a button to the Token Controls of the Foundry Scene Controls that opens the
 
 Allows the user to specify the default darkness level for Visioner uses in the World to determine Low Light conditions. This is important for AVS for applying concealment from tokens without special vision or other senses. This value may be individually overridden on a scene-by-scene basis by adjusting a slider in each scene's configuration dialog.
 
-### Visioner Manager Settings
+### Visioner Dialogs Settings
 
 #### Visioner Manager Roll Comparison
 

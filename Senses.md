@@ -1,24 +1,23 @@
 <!-- markdownlint-disable MD041 -->
+<!-- markdownlint-disable MD036 -->
 ## Senses Guide for GMs
 
 ### Sense Icons
 
 **In several GUI interfaces (e.g hover tooltips and the Seek Action Dialog) the following icons are used to show what sense is being used by one token to perceive another:**
 
-<!-- markdownlint-disable MD033 -->
 | **Sense** | **Icon** |
 | --- | --- |
-| Tremorsense | <img src="images/senses/sense-icon-tremorsense.png" alt="Tremorsense" style="width:36px; height:auto;" /> |
-| Lifesense | <img src="images/senses/sense-icon-lifesense.png" alt="Lifesense" style="width:36px; height:auto;" /> |
-| Scent | <img src="images/senses/sense-icon-scent.png" alt="Scent" style="width:36px; height:auto;" /> |
-| Hearing | <img src="images/senses/sense-icon-hearing.png" alt="Hearing" style="width:36px; height:auto;" /> |
-| Greater Darkvision | <img src="images/senses/sense-icon-greaterdarkvision.png" alt="Greater Darkvision" style="width:36px; height:auto;" /> |
-| Darkvision | <img src="images/senses/sense-icon-darkvision.png" alt="Darkvision" style="width:36px; height:auto;" /> |
-| Low Light Vision | <img src="images/senses/sense-icon-lowlightvision.png" alt="Low Light Vision" style="width:36px; height:auto;" /> |
-| See Invisibility | <img src="images/senses/sense-icon-seeinvisibility.png" alt="See Invisibility" style="width:36px; height:auto;" /> |
-| Vision/ Light Perception | <img src="images/senses/sense-icon-vision.png" alt="Vision" style="width:36px; height:auto;" /> |
-| Echolocation | <img src="images/senses/sense-icon-echolocation.png" alt="Echolocation" style="width:36px; height:auto;" /> |
-<!-- markdownlint-enable MD033 -->
+| Tremorsense | ![Tremorsense](images/senses/sense-icon-tremorsense.png) |
+| Lifesense | ![Lifesense](images/senses/sense-icon-lifesense.png) |
+| Scent | ![Scent](images/senses/sense-icon-scent.png) |
+| Hearing | ![Hearing](images/senses/sense-icon-hearing.png) |
+| Greater Darkvision | ![Greater Darkvision](images/senses/sense-icon-greaterdarkvision.png) |
+| Darkvision | ![Darkvision](images/senses/sense-icon-darkvision.png) |
+| Low Light Vision | ![Low Light Vision](images/senses/sense-icon-lowlightvision.png) |
+| See Invisibility | ![See Invisibility](images/senses/sense-icon-seeinvisibility.png) |
+| Vision/ Light Perception | ![Vision](images/senses/sense-icon-vision.png) |
+| Echolocation | ![Echolocation](images/senses/sense-icon-echolocation.png) |
 
 ### Vision Types & Lighting
 
@@ -51,6 +50,8 @@ When a foundry-invisible token is detected by lifesense, Visioner adds a cyan PI
 | Lifesense GUI - Un-Targeted | Lifesense GUI - Targeted |
 | --------------------------- | ------------------------ |
 | ![Lifesense GUI un-targeted](images/senses/lifesense-untargeted.png) | ![Lifesense GUI Targeted](images/senses/lifesense-targeted.png) |
+
+*Note that hovering over a lifesense-detected token displays distance as a tooltip*
 
 ### Conditions
 
