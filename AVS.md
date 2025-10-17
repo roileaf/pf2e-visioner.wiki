@@ -3,7 +3,7 @@
 
 ## Overview
 
-AVS (Automatic Vision System) actually covers more than just vision. It is a comprehensive system for tracking observation between tokens based on a variety of environmental factors, effects and conditions, and senses. When AVS is active, users will still need to make manual adjustments, but AVS is designed to minimize the workload due to lighting, concealment regions, and other common ambient factors.
+AVS (Automatic Vision System) actually covers more than just vision. It's a comprehensive system for tracking observation between tokens based on a variety of environmental factors, effects and conditions, and senses. When AVS is active users will still need to make some manual adjustments, but AVS is designed to minimize the workload by handling lighting, concealment regions, and other common ambient factors.
 
 **In the following example, AVS is active and being used to manage how the Goblin Warrior sees Erzen:**
 
@@ -14,24 +14,25 @@ Lighting conditions, impairment to the sense used, or a region of concealment is
 Merisiel, on the other hand, is manually set to Observed. Manual "overrides" are important and common even when AVS is enabled both for enforcing GM discretion, or because an action has been taken which influences observation outside the scope of ambient conditions. In order to turn control of the token pair back over to AVS, the GM will often use the [Change Validation Manager](Change-Validation-Manager) which will prompt them to revert to AVS as tokens are moved or conditions change.
 
 > [!NOTE]
-> ***In addition to relying on the validation manager's prompts, the GM may return observation control to AVS at any time from the Vision Manager by selecting the lighting bolt icon within a dialog and applying the change***
+> ***In addition to relying on the validation manager's prompts, the GM may return observation control to AVS at any time from the Visioner Manager or from an Action Dialog by selecting the lighting bolt icon and applying the change***
 
 ## AVS and the Senses
 
-While a large focus of AVS is on perception through vision, AVS supports all pf2e senses to a degree (with full and automated support for every sense forthcoming.) When multiple precise senses are available, and one is impaired or deactivated, AVS will "use" the best functioning precise sense available. If no precise senses are available, AVS will fall back to imprecise senses applying RAW.
+While a large focus of AVS is on perception through vision, AVS supports other pf2e senses. When multiple precise senses are available, and one is impaired or deactivated, AVS will use the best functioning precise sense available. If no precise senses are available, AVS will fall back to imprecise senses. Pathfinder 2e rules will apply (imprecise senses can only grant a maximum perception of `Hidden`, for example)
 
-For example, a creature with precise echolocation will still "see" tokens as Observed even in darkness, through smoke or mist, or if blinded. The Foundry UI will reflect vision impairment, but the Visioner observation state will correctly remain observed for the sake of other module mechanics.
+*Example:*  
+*A creature with precise echolocation will still "see" tokens as Observed even in darkness, through smoke or mist, or if blinded. The Foundry UI will reflect vision impairment, but the Visioner observation state will correctly remain observed for the sake of other module mechanics.*
 
-Several of the senses, such as tremorsense and lifesense, have their base system functionality extended in some way by AVS. The breadth of these improvements is beyond the scope if this page, but each will [have their own documentation here.](Senses)
+Several of the senses, such as tremorsense and lifesense, have their base system functionality extended in some way by AVS. The breadth of these improvements is beyond the scope if this page, but each has its own documentation on the [senses wiki page.](Senses)
 
 ## Lighting
 
-In many cases, where vision is an actor's main means of perception, lighting plays a key role in determining degrees of observation. This is an area where AVS can be exceptionally helpful. Actors without low-light vision, darkvision, or other precise means of observation will automatically see tokens illuminated by low-light as concealed, and tokens that are in unlit areas will be treated as hidden.
+When vision is an actor's main sense, lighting plays a key role in determining degrees of observation. Actors using sight without low-light vision or darkvision will automatically see tokens illuminated by low-light as concealed and tokens that are in unlit areas as hidden.
 
 As tokens move between different levels of light, users with Visioner [tooltips](Home#tooltips) enabled will see state changes happen in real time, without the need to open the Visioner Manager or waiting to see the effect of an action taken.
 
-> [!NOTE]
-> ***oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection, adds flat checks for concealment and hidden, and provides a heat-map for lighting conditions that many GMs may find useful***
+> [!TIP]
+> ***oWave's excellent module [pf2e utility buttons](https://github.com/oWave/pf2e-flatcheck-helper) interfaces with Visioner's low-light and no-light detection and adds flat checks for `Concealed` and `Hidden` states***
 
 [Light sources and darkness sources](Light-Conditions) can be individually configured, as well as the way Visioner uses ambient lighting conditions to determine which tokens are dimly-lit.
 

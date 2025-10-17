@@ -8,12 +8,12 @@ PF2e Visioner's automated perception and cover systems use information hard-code
 
 ***These systems are easily toggled off in settings and are designed to be as easy to override as possible while enabled.***
 
-No Foundry scene can be pre-hardcoded with *all* the information needed to replace the creative interpretation of a map or GM discretion. The automation systems are designed to provide recommended rules-informed baselines to save GMs even more time and effort managing visibility and cover - they aren't intended to replace the adjudication process entirely.
+No Foundry scene can be pre-hardcoded with *all* the information needed to replace the creative interpretation of a map or GM discretion. The [Automatic Visibility System (AVS)](AVS) and the [Auto-Cover](Cover#auto-cover) systems are designed to provide recommended rules-informed baselines to save GMs even more time and effort managing visibility and cover - they aren't intended to replace the adjudication process entirely.
 
-Some users may want to accept auto-cover and visibility calculations unconditionally at times to expedite gameplay, but please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask users to consider this both as you play and as you submit bug reports and feature requests.
+Some users may want to accept cover and visibility calculations unconditionally at times to expedite gameplay, but please recognize the trade-off: the algorithm may not fully consider all the conditions in your imaginary world. We ask users to consider this both as you play and as you submit bug reports and feature requests.
 
 > [!WARNING]
-> ***There is a known edge case when AVS is enabled in which tokens on the very edge of another token's Foundry line of sight may have vision states applied by AVS that are inconsistent with how core Foundry measures the visibility of the token. The degree to which this might negatively affect immersion depends on the table, but we strongly encourage you to read about the phenomenon more on the [Known Issues](Known-Issues#avs-line-of-sight-conflict) page of this document***
+> ***There is a known edge case when AVS is enabled in which tokens on the very edge of another token's Foundry line of sight may have vision states applied by AVS that are inconsistent with how core Foundry measures the visibility of the token. The degree to which this might negatively affect immersion depends on the preferences of your table, but we strongly encourage you to read more about the phenomenon on the [Known Issues](Known-Issues#avs-line-of-sight-conflict) page of this document***
 
 ## Basics - Visioner Manager and Action Dialogs
 
@@ -103,33 +103,31 @@ Cover visualization shows a heatmap overlay showing areas and degree of cover fr
 
 The following internal terminology may prove useful to advanced users:
 
-- **Action Results Dialog:** (often shortened to Results Dialog) The Visioner-provided dialog attached to several actions (for example: Seek, Sneak, Hide, Take Cover). It lists token-pairs, the current state and Visioner recommendations, and provides controls to accept or reject changes either per-row or in bulk.
+- **Action Results Dialog:** (often shortened to Results Dialog) The Visioner-provided dialog attached to several actions (for example: Seek, Sneak, Hide, Take Cover). It lists token-pairs, the current state of each, and Visioner recommendations on how Visibility or Cover states might change based on the results of the action taken. Within these dialogs, Visioner provides controls to accept or reject changes row-by-row or in bulk.
 
 - **Auto-Cover:** The subsystem of Visioner which uses tokens and walls to apply conditional cover relationships between tokens without manual intervention. When enabled, tokens' relative degree of cover from one another is determined and updated by the module as they move through the scene. There are several ways to manually adjust relative cover states granted by the system, as needed.
 
 - **AVS:** Automated Visibility System. AVS is the subsystem the module uses to automatically update the state of observation between token-pairs. It considers senses other than vision, conditions and effects on the actor, line of sight, and conditions on the scene (such as lighting).
 
-- **AVS Concealment:** A type of scene region Visioner treats as an area of concealment (for example smoke or mist). AVS ray-tests these regions between an observer and target and applies concealment if appropriate; unlike event-triggered regions, these do not require a token to enter the region to affect observation.
+- **AVS Concealment (Region):** A type of scene region Visioner treats as an area of concealment (for example smoke or mist). AVS performs ray-cast tests for these regions between an observer and target and applies concealment if appropriate; unlike event-triggered regions, these do not require a token to enter the region to affect observation.
 
 - **Bright Light:** A lighting level in Visioner/Foundry in which normal vision treats tokens as fully observed. Bright light is the baseline for clear visibility in the lighting rules.
 
-- **Change Validation Manager:** GUI dialog comprised of a floating indicator button and a corresponding dialog. When token movement or line of sight changes in a way which may warrant removing an AVS override, this system allows visibility states to be quickly turned back over to AVS. Visioner won't ever perform this automatically, because removing more restrictive degrees of cover before the GM is ready could be extremely disruptive to immersion.
+- **Change Validation Manager:** GUI dialog comprised of a floating indicator button and a corresponding dialog. When token movement or line of sight changes in a way which may warrant removing an AVS override, this system allows visibility states to be quickly turned back over to AVS. Visioner won't ever perform this automatically, because removing more restrictive degrees of observation before the GM is ready could be extremely disruptive to immersion.
 
 - **Dim Light:** A lighting level in Visioner/Foundry that typically causes tokens without special vision to be treated as concealed. Dim light corresponds to low-light or shadowed conditions and is used by AVS when determining degrees of observation.
 
 - **Foundry-Hidden:** The internal mechanism Foundry VTT uses to flag tokens not to be drawn on player canvas. This does *not* refer to the pf2e system condition of `Hidden`. Tokens that are Foundry-Hidden are neither visible nor interactable by users who don't have Gamemaster or Assistant Gamemaster user roles and are skipped over by AVS in order to save calculations.
 
-- **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. Example: tokens are made Foundry-Invisible to all clients for whom they are `Undetected`.
+- **Foundry-Invisible:** When the module uses a flag or effect on a token to tell Foundry not to draw that token on one or more player canvases. Like Foundry-Hidden, this does not refer to invisibility in the context of the system condition. Whereas Foundry-Hidden is a core feature that affects all non-GM users, flags and effects can be used in more flexible ways when specific contexts require it. *Example: tokens are made Foundry-Invisible to all clients for whom they are `Undetected`.*
 
-- **Imprecise Sense:** (PF2e definition) An imprecise sense lets you know that a creature is present in the general area but doesn’t reveal its exact square or precise location. In Visioner this typically means the actor can at best achieve a `Concealed` or `Hidden` observation state unless another precise sense is available.
-
-- **Manual Override:** A visibility or cover state explicitly set by a user or as the result of an action that supersedes AVS-computed results for that token-pair. Manual overrides are stored in token flags and are tracked by the Change Validation Manager so the GM may later accept AVS recomputation or retain the override.
+- **Imprecise Sense:** An imprecise sense lets you know that a creature is present in the general area but doesn’t reveal its exact square or precise location. In Visioner this typically means the actor can at best detect tokens with a `Hidden` observation state unless another precise sense is available.
 
 - **Observer:** Within a token-pair, the observer is the token observing a target.
 
-- **Override (AVS):** A flagged state on a token-pair that supersedes AVS. Overrides may be created manually by a GM (Manual Override) or set by accepting a Visioner action recommendation; the Change Validation Manager helps identify when those overrides no longer match AVS's expected state.
+- **Override (AVS):** A flagged state on a token-pair that supersedes AVS. Overrides may be set manually by a GM or set by accepting a Visioner action recommendation; the Change Validation Manager helps identify when those overrides no longer match AVS's expected state.
 
-- **Precise Sense:** (PF2e definition) A precise sense pinpoints a creature’s location to a specific square or exact position, enabling the observer to determine the creature’s exact location. In Visioner a precise sense can allow an actor to achieve an `Observed` state even when vision is otherwise impaired.
+- **Precise Sense:** A precise sense pinpoints a creature’s location to a specific square or exact position, enabling the observer to determine the creature’s exact location. In Visioner a precise special sense can allow an actor to achieve an `Observed` state even when vision is otherwise impaired.
 
 - **Quick Edit:** Streamlined dialog used to quickly manage vision and cover for a single token pair or for applying the same bulk change between multiple token pairs. Select observers and foundry-target targets and use the abridged dialog to apply.
 
@@ -137,10 +135,10 @@ The following internal terminology may prove useful to advanced users:
 
 - **Special Senses:** Collective term for non-visual detection methods (for example tremorsense, lifesense, echolocation). In Visioner these senses are considered alongside vision when AVS determines observation states; each special sense may be configured as Precise or Imprecise on an actor which affects the observation outcome.
 
-- **Target:** Within a token-pair, the target is the token being observed. This is not to be confused with a targeted token within Foundry, or the target of an action within pf2e. When Foundry or gameplay targets are spoken of in the wiki, we may say visibility-target or cover-target for the purpose of disambiguation.
+- **Target:** Within a token-pair, the target is the token being observed. This is not to be confused with a targeted token within Foundry, or the target of an action within pf2e. When Foundry or gameplay targeting is also referenced in the wiki, we may say visibility-target or cover-target to signify the target of a token-pair, and targeted token to signify Foundry mechanics.
 
-- **Token-Pair:** A single conditional relationship between two tokens with regard to visibility or cover.
+- **Token-Pair:** A single set of conditional relationships between two tokens with regard to visibility and cover. A token might have standard cover from - and be hidden to - one observer but have no cover from - and be observed by - another; each unique relationship requires its own tracking. This is a foundational need that Visioner was developed to address. At one time, within each token-pair the user will work with visibility and cover states using one token as the observer and the other as the target.
 
-- **Visioner Manager:** Main UI Dialog that can be called up by GM-role users at any time. It shows and manages both visibility and cover token-pair relationships.
+- **Visioner Manager:** A central UI Dialog that can be called up by GM-role users at any time. It shows and manages both visibility and cover token-pair relationships for manual adjustment.
 
-- **Visioner Visibility:** A type of scene region that enforces a hard visibility override (Observed, Concealed, Hidden, or Unobserved) when configured and applied to tokens entering or within the region. Unlike AVS Concealment, Visioner Visibility regions use Foundry scene region events (for example Token Enters / Token Exits) to apply their behavior.
+- **Visioner Visibility (Region):** A type of scene region that enforces a hard visibility override (Observed, Concealed, Hidden, or Unobserved) when configured and applied to tokens entering or within the region. Unlike AVS Concealment, Visioner Visibility regions use Foundry scene region events (for example Token Enters / Token Exits) to apply their behavior.
