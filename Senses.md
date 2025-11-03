@@ -45,7 +45,7 @@ All vision types are blocked by the Blinded condition.
 
 Lifesense allows users to detect tokens that Foundry would not normally even display, which would block users lacking GM Vision from properly targeting and interacting with them.
 
-When a foundry-invisible token is detected by lifesense, Visioner adds a cyan PIXI box around the spaces the token occupies to show that a creature is within its range. Such a creature may be targeted and un-targeted by `right-clicking` (`SHIFT` + `right-click` for multiples). Once a creature is selected, the cyan box will change color to reflect the target's disposition.
+When a foundry-invisible token is detected by lifesense, Visioner adds a cyan PIXI box around the spaces the token occupies to show that a creature is within its range. Such a creature may be targeted and un-targeted by `T` (`SHIFT` + `T` for multiples). Once a creature is selected, the cyan box will change color to reflect the target's disposition.
 
 | Lifesense GUI - Un-Targeted | Lifesense GUI - Targeted |
 | --------------------------- | ------------------------ |
