@@ -19,11 +19,16 @@ PF2e Visioner provides powerful rule elements that allow you to create complex v
 
 The `PF2eVisionerEffect` rule element is a flexible system that can handle:
 
-- **Sense modifications** - Change sense ranges and precision
-- **Visibility overrides** - Force specific visibility states
-- **Cover overrides** - Provide or block cover
-- **Action qualifications** - Control what counts for action prerequisites
-- **Conditional states** - Apply effects based on conditions
+- **Sense modifications** - Change sense ranges and precision (darkvision, hearing, etc.)
+- **Detection mode modifications** - Modify detection mode ranges and precision
+- **Visibility overrides** - Force specific visibility states with direction control
+- **Distance-based visibility** - Apply visibility states based on distance bands
+- **Cover overrides** - Provide or block cover to specific targets
+- **Cover provision** - Make tokens provide cover to others
+- **Action qualifications** - Control action prerequisites
+- **Conditional states** - Apply states based on conditions
+- **Lighting modifications** - Modify lighting levels affecting visibility
+- **Off-guard suppression** - Suppress off-guard penalty from hidden/undetected attackers
 
 ### Basic Structure
 
@@ -237,6 +242,7 @@ Apply different visibility states based on distance between tokens. Perfect for 
   - `maxDistance` (number): Maximum distance in feet (null for no maximum/infinity)
   - `state` (string): Visibility state - `"observed"`, `"concealed"`, `"hidden"`, `"undetected"`
 - `source` (string): Identifier for source tracking
+- `priority` (number): Priority for conflict resolution (default: 100)
 - `predicate` (array): Optional PF2e predicate for conditional application
 
 **Example - Heavy Precipitation:**
@@ -446,8 +452,14 @@ Apply visibility or cover states based on conditions.
 - `condition` (string): Condition to check - `"invisible"`, `"concealed"`, `"hidden"`, `"undetected"`
 - `thenState` (string): State if condition is true
 - `elseState` (string|null): State if condition is false
-- `stateType` (string): Type of state - `"visibility"` or `"cover"`
-- Other properties from overrideVisibility operation
+- `stateType` (string): Type of state - `"visibility"` or `"cover"` (default: `"visibility"`)
+- `direction` (string): Relationship direction - `"from"` or `"to"`
+- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"`
+- `tokenIds` (array): Array of token document IDs (required when `observers` is `"specific"`)
+- `source` (string): Identifier for source tracking
+- `priority` (number): Priority for conflict resolution (default: 100)
+- `range` (number): Optional distance limit in feet
+- `predicate` (array): Optional PF2e predicate for conditional application
 
 **Example:**
 
@@ -568,7 +580,7 @@ Grants concealment but can't be used for Hide or Sneak:
     {
       "type": "modifyActionQualification",
       "qualifications": {
-        "hide": { "canUseThisConcealment": false },
+        "hide": { "qualifiesOnConcealment": false },
         "sneak": { "endPositionQualifies": false }
       },
       "source": "blur-spell"
