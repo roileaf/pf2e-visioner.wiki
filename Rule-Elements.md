@@ -178,10 +178,10 @@ Override the visibility state between tokens, bypassing AVS calculations.
 **Properties:**
 
 - `state` (string): Visibility state - `"observed"`, `"concealed"`, `"hidden"`, `"undetected"`
-- `direction` (string): Relationship direction
+- `direction` (string): Relationship direction (default: `"from"`)
   - `"from"` - Observers see subject differently (e.g., Blur makes you concealed to others)
   - `"to"` - Subject sees observers differently (e.g., you see others as hidden)
-- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"`
+- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"` (default: `"all"`)
 - `tokenIds` (array): Array of token document IDs (required when `observers` is `"specific"`)
 - `source` (string): Identifier for source tracking (used for qualifications)
 - `range` (number): Optional distance limit in feet
@@ -232,10 +232,10 @@ Apply different visibility states based on distance between tokens. Perfect for 
 
 **Properties:**
 
-- `direction` (string): Relationship direction
+- `direction` (string): Relationship direction (default: `"from"`)
   - `"from"` - Observers see subject differently based on distance
   - `"to"` - Subject sees observers differently based on distance
-- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"`
+- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"` (default: `"all"`)
 - `tokenIds` (array): Array of token document IDs (required when `observers` is `"specific"`)
 - `distanceBands` (array): Array of distance band objects, each with:
   - `minDistance` (number): Minimum distance in feet (null or 0 for no minimum)
@@ -316,10 +316,10 @@ Override cover states between tokens.
 **Properties:**
 
 - `state` (string): Cover state - `"none"`, `"lesser"`, `"standard"`, `"greater"`
-- `direction` (string): Relationship direction
+- `direction` (string): Relationship direction (default: `"from"`)
   - `"to"` - Token provides cover TO others (e.g., tower shield)
   - `"from"` - Token receives cover FROM others
-- `targets` (string): Who gets the cover - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"`
+- `targets` (string): Who gets the cover - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"` (default: `"all"`)
 - `tokenIds` (array): Array of token document IDs (required when `targets` is `"specific"`)
 - `source` (string): Identifier for source tracking
 - `range` (number): Optional distance limit
@@ -452,9 +452,8 @@ Apply visibility or cover states based on conditions.
 - `condition` (string): Condition to check - `"invisible"`, `"concealed"`, `"hidden"`, `"undetected"`
 - `thenState` (string): State if condition is true
 - `elseState` (string|null): State if condition is false
-- `stateType` (string): Type of state - `"visibility"` or `"cover"` (default: `"visibility"`)
-- `direction` (string): Relationship direction - `"from"` or `"to"`
-- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"`
+- `direction` (string): Relationship direction - `"from"` or `"to"` (default: `"from"`)
+- `observers` (string): Who is affected - `"all"`, `"allies"`, `"enemies"`, `"selected"`, `"targeted"`, `"specific"` (default: `"all"`)
 - `tokenIds` (array): Array of token document IDs (required when `observers` is `"specific"`)
 - `source` (string): Identifier for source tracking
 - `priority` (number): Priority for conflict resolution (default: 100)
