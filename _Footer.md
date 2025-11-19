@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 > [!CAUTION]
-> Please be aware that this wiki is under construction for the 4.x version of pf2e Visioner
+> Please be aware that this wiki is under construction for the 5.x version of pf2e Visioner
 >
 > Documentation may as of yet be incomplete and there is no wiki for previous versions.
 >
