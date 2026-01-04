@@ -6,9 +6,8 @@ PF2e Visioner hardcodes accommodations for Pathfinder 2e feats and features that
 
 Homebrew feats may eventually receive support for similar functionality through the use of custom Rule Elements at later stages of development.
 
-> [!IMPORTANT]
-> ***Feats that require or upgrade other feats as prerequisites are marked as such to make them easier to follow; however, the module does not enforce these prerequisites***  
-> ***PF2e Visioner does not attempt to enforce movement limits, but does add a reminder of max movement when taking the Sneak action***
+> [!IMPORTANT] > **_Feats that require or upgrade other feats as prerequisites are marked as such to make them easier to follow; however, the module does not enforce these prerequisites_**  
+> **_PF2e Visioner does not attempt to enforce movement limits, but does add a reminder of max movement when taking the Sneak action_**
 
 ### Camouflage
 
@@ -76,8 +75,7 @@ Trigger: Token begins a Sneak within difficult terrain matching their chosen typ
 
 ### That's Odd
 
-> [!WARNING]
-> ***We may be revising or removing the way this feat functions if we determine it doesn't quite fit the spirit of the Paizo description as written***
+> [!WARNING] > **_We may be revising or removing the way this feat functions if we determine it doesn't quite fit the spirit of the Paizo description as written_**
 
 - All Seek Actions performed within range of an anomaly (Loot Token, Trap Token, or Visioner Hidden Wall) are treated as success
 
@@ -100,3 +98,9 @@ Requires/ improves [Very Sneaky](#very-sneaky)
 
 - Maximum movement in the Start Sneak callout and Sneak Results chip are adjusted up to the token's actor's full speed
 - Within the Sneak Results dialog, Start Position prerequisites are ignored for the purpose of validating the roll result.
+
+### Sniping Duo
+
+- Adds a Token Config UI field to designate a **Sniping Duo Spotter** for a sniper with _Sniping Duo Dedication_.
+- Auto cover: the designated spotter does **not** grant **lesser cover** for **ranged Strikes** made between the duo members.
+- Chat: when this applies, an indicator is added to the attack chat card showing cover was ignored due to **Sniping Duo Dedication**.
