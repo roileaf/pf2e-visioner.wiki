@@ -137,6 +137,8 @@ The following internal terminology may prove useful to advanced users:
 
 - **Target:** Within a token-pair, the target is the token being observed. This is not to be confused with a targeted token within Foundry, or the target of an action within pf2e. When Foundry or gameplay targeting is also referenced in the wiki, we may say visibility-target or cover-target to signify the target of a token-pair, and targeted token to signify Foundry mechanics.
 
+- **Timed Override:** A manual AVS override that automatically expires after a specified duration. Timed overrides can be round-based (tied to combat turns) or real-time (wall-clock minutes). When the timer expires, the override is removed and AVS resumes controlling that token pair. See [Timers](Timers) for detailed information.
+
 - **Token-Pair:** A single set of conditional relationships between two tokens with regard to visibility and cover. A token might have standard cover from - and be hidden to - one observer but have no cover from - and be observed by - another; each unique relationship requires its own tracking. This is a foundational need that Visioner was developed to address. At one time, within each token-pair the user will work with visibility and cover states using one token as the observer and the other as the target.
 
 - **Visioner Manager:** A central UI Dialog that can be called up by GM-role users at any time. It shows and manages both visibility and cover token-pair relationships for manual adjustment.

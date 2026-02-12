@@ -15,6 +15,23 @@ Visioner adds a results dialog to actions allowing GMs to easily alter the visib
 > [!NOTE]
 > ***The token avatars in these dialogs are interactive. Clicking on them will pan the canvas to center on the token represented***
 
+### Timer Button (Clock Icon)
+
+Each row in action results dialogs includes a timer button (clock icon) that allows you to configure a [timed override](Timers) for that specific token pair:
+
+- **Click the clock button** to open the Timer Duration Dialog
+- **Configure duration** (rounds or real-time) and timing settings
+- The button **highlights** to show a timer is configured for that row
+- When you **apply the action changes**, the override is created with the timer attached
+
+This allows you to apply temporary visibility changes that automatically expire. For example:
+
+- Hide action that expires at the start of an enemy's turn
+- Invisibility spell lasting 3 rounds
+- Temporary concealment effect with a real-time duration
+
+See [Timers](Timers) for complete information about configuring and managing timed overrides.
+
 ### Filters
 
 Each action dialog is able to filter results based on a number of criteria represented by checkboxes in the header of the window. Token pairs that are filtered out from view are ***not*** acted upon when changes are applied.
